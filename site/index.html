@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@vulh/dsys playground</title>
+    <meta
+      name="description"
+      content="@vulh/dsys: shadcn/ui-style React components on Radix UI, Tailwind CSS v4 and Font Awesome."
+    />
+    <title>@vulh/dsys docs</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('dsys-theme') ?? 'system';
+        const dark = theme === 'dark' || (theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', dark);
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

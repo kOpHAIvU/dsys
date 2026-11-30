@@ -1,0 +1,3743 @@
+{
+  "accordion": {
+    "exports": [
+      "Accordion",
+      "AccordionContent",
+      "AccordionItem",
+      "AccordionTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Accordion",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AccordionContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AccordionItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AccordionTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "alert-dialog": {
+    "exports": [
+      "AlertDialog",
+      "AlertDialogAction",
+      "AlertDialogCancel",
+      "AlertDialogContent",
+      "AlertDialogDescription",
+      "AlertDialogFooter",
+      "AlertDialogHeader",
+      "AlertDialogOverlay",
+      "AlertDialogPortal",
+      "AlertDialogTitle",
+      "AlertDialogTrigger"
+    ],
+    "parts": [
+      {
+        "name": "AlertDialog",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogAction",
+        "description": "Confirms the action. Use `variant=\"destructive\"` for irreversible actions.",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "AlertDialogCancel",
+        "description": "Dismisses the dialog. Receives focus when the dialog opens.",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "outline",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "AlertDialogContent",
+        "description": "",
+        "props": [
+          {
+            "name": "container",
+            "type": "Element | DocumentFragment | null",
+            "default": null,
+            "required": false,
+            "description": "Element to portal into (defaults to `document.body`)."
+          }
+        ]
+      },
+      {
+        "name": "AlertDialogDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogOverlay",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogPortal",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogTitle",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertDialogTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "alert": {
+    "exports": [
+      "Alert",
+      "AlertDescription",
+      "AlertTitle",
+      "alertVariants"
+    ],
+    "parts": [
+      {
+        "name": "Alert",
+        "description": "",
+        "props": [
+          {
+            "name": "icon",
+            "type": "IconDefinition | null",
+            "default": null,
+            "required": false,
+            "description": "Custom icon; `null` hides it. Status variants get a default icon."
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\" | \"info\" | \"success\" | \"warning\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "AlertDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AlertTitle",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "aspect-ratio": {
+    "exports": [
+      "AspectRatio"
+    ],
+    "parts": [
+      {
+        "name": "AspectRatio",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "avatar": {
+    "exports": [
+      "Avatar",
+      "AvatarFallback",
+      "AvatarImage"
+    ],
+    "parts": [
+      {
+        "name": "Avatar",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "AvatarFallback",
+        "description": "Shown while the image loads or when it fails. Defaults to a user icon when no children are given.",
+        "props": []
+      },
+      {
+        "name": "AvatarImage",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "badge": {
+    "exports": [
+      "Badge",
+      "badgeVariants"
+    ],
+    "parts": [
+      {
+        "name": "Badge",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"secondary\" | \"outline\" | \"destructive\" | \"info\" | \"success\" | \"warning\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "breadcrumb": {
+    "exports": [
+      "Breadcrumb",
+      "BreadcrumbEllipsis",
+      "BreadcrumbItem",
+      "BreadcrumbLink",
+      "BreadcrumbList",
+      "BreadcrumbPage",
+      "BreadcrumbSeparator"
+    ],
+    "parts": [
+      {
+        "name": "Breadcrumb",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "BreadcrumbEllipsis",
+        "description": "",
+        "props": [
+          {
+            "name": "label",
+            "type": "string",
+            "default": "More",
+            "required": false,
+            "description": "Screen-reader text (translate it in your app)."
+          }
+        ]
+      },
+      {
+        "name": "BreadcrumbItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "BreadcrumbLink",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Render a router link (e.g. `<Link>`) with breadcrumb styles."
+          }
+        ]
+      },
+      {
+        "name": "BreadcrumbList",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "BreadcrumbPage",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "BreadcrumbSeparator",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "button-group": {
+    "exports": [
+      "ButtonGroup",
+      "ButtonGroupSeparator",
+      "ButtonGroupText",
+      "buttonGroupVariants"
+    ],
+    "parts": [
+      {
+        "name": "ButtonGroup",
+        "description": "Attaches buttons, inputs and selects into one control. Give it an `aria-label` describing the group.",
+        "props": [
+          {
+            "name": "orientation",
+            "type": "\"vertical\" | \"horizontal\" | null",
+            "default": "horizontal",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ButtonGroupSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ButtonGroupText",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "button": {
+    "exports": [
+      "Button",
+      "buttonVariants"
+    ],
+    "parts": [
+      {
+        "name": "Button",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": "Render the child element (e.g. a router `<Link>`) with button styles."
+          },
+          {
+            "name": "loading",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": "Shows a spinner and disables the button."
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "calendar": {
+    "exports": [
+      "Calendar",
+      "CalendarDayButton"
+    ],
+    "parts": [
+      {
+        "name": "Calendar",
+        "description": "react-day-picker v9 themed with design tokens. Every DayPicker prop passes through:\n`mode`, `selected`, `onSelect`, `locale` (date-fns locale) and `labels` for translated aria labels.",
+        "props": [
+          {
+            "name": "buttonVariant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "ghost",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "CalendarDayButton",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "card": {
+    "exports": [
+      "Card",
+      "CardAction",
+      "CardContent",
+      "CardDescription",
+      "CardFooter",
+      "CardHeader",
+      "CardTitle"
+    ],
+    "parts": [
+      {
+        "name": "Card",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardAction",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CardTitle",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "carousel": {
+    "exports": [
+      "Carousel",
+      "CarouselApi",
+      "CarouselContent",
+      "CarouselItem",
+      "CarouselNext",
+      "CarouselPrevious",
+      "useCarousel"
+    ],
+    "parts": [
+      {
+        "name": "Carousel",
+        "description": "",
+        "props": [
+          {
+            "name": "opts",
+            "type": "Partial<OptionsType>",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "orientation",
+            "type": "\"vertical\" | \"horizontal\"",
+            "values": [
+              "\"vertical\"",
+              "\"horizontal\""
+            ],
+            "default": "horizontal",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "plugins",
+            "type": "CreatePluginType<LoosePluginType, {}>[]",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "setApi",
+            "type": "((api: EmblaCarouselType) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "CarouselContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CarouselItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CarouselNext",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Render the child element (e.g. a router `<Link>`) with button styles."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Next slide",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "loading",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Shows a spinner and disables the button."
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "icon-sm",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "outline",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "CarouselPrevious",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Render the child element (e.g. a router `<Link>`) with button styles."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Previous slide",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "loading",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Shows a spinner and disables the button."
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "icon-sm",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "outline",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "chart": {
+    "exports": [
+      "ChartContainer",
+      "ChartLegend",
+      "ChartLegendContent",
+      "ChartStyle",
+      "ChartTooltip",
+      "ChartTooltipContent",
+      "useChart"
+    ],
+    "parts": [
+      {
+        "name": "ChartContainer",
+        "description": "Responsive recharts wrapper. `config` maps each series key to a label and a color; colors become\n`--color-<key>` CSS variables, so series use `fill=\"var(--color-desktop)\"`. Default to `var(--chart-1…5)`.",
+        "props": [
+          {
+            "name": "config",
+            "type": "ChartConfig",
+            "default": null,
+            "required": true,
+            "description": ""
+          },
+          {
+            "name": "initialDimension",
+            "type": "{ width: number; height: number; }",
+            "default": "{ width: 320, height: 200 } as const",
+            "required": false,
+            "description": "Size used before the container is measured (SSR, tests)."
+          }
+        ]
+      },
+      {
+        "name": "ChartLegend",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ChartLegendContent",
+        "description": "",
+        "props": [
+          {
+            "name": "hideIcon",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "nameKey",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "payload",
+            "type": "readonly LegendPayloadItem[]",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "verticalAlign",
+            "type": "\"top\" | \"bottom\" | \"middle\"",
+            "values": [
+              "\"top\"",
+              "\"bottom\"",
+              "\"middle\""
+            ],
+            "default": "bottom",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ChartStyle",
+        "description": "",
+        "props": [
+          {
+            "name": "config",
+            "type": "ChartConfig",
+            "default": null,
+            "required": true,
+            "description": ""
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "default": null,
+            "required": true,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ChartTooltipContent",
+        "description": "",
+        "props": [
+          {
+            "name": "active",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "formatter",
+            "type": "((value: unknown, name: string | number, item: TooltipPayloadItem, index: number, payload: unknown) => ReactNode)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "hideIndicator",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "hideLabel",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "indicator",
+            "type": "\"line\" | \"dot\" | \"dashed\"",
+            "values": [
+              "\"line\"",
+              "\"dot\"",
+              "\"dashed\""
+            ],
+            "default": "dot",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "label",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "labelClassName",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "labelFormatter",
+            "type": "((label: ReactNode, payload: readonly TooltipPayloadItem[]) => ReactNode)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "labelKey",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "nameKey",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "payload",
+            "type": "readonly TooltipPayloadItem[]",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "checkbox": {
+    "exports": [
+      "Checkbox"
+    ],
+    "parts": [
+      {
+        "name": "Checkbox",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "collapsible": {
+    "exports": [
+      "Collapsible",
+      "CollapsibleContent",
+      "CollapsibleTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Collapsible",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CollapsibleContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CollapsibleTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "combobox": {
+    "exports": [
+      "Combobox"
+    ],
+    "parts": [
+      {
+        "name": "Combobox",
+        "description": "Searchable single select built on Popover + Command.",
+        "props": [
+          {
+            "name": "options",
+            "type": "ComboboxOption[]",
+            "default": null,
+            "required": true,
+            "description": ""
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "aria-label",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "clearable",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": "Allow clicking the selected option again to clear it."
+          },
+          {
+            "name": "contentClassName",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "defaultValue",
+            "type": "string",
+            "default": "",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "emptyText",
+            "type": "ReactNode",
+            "default": "No results.",
+            "required": false,
+            "description": "Shown when the search has no match."
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "onValueChange",
+            "type": "((value: string) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "default": "Select an option",
+            "required": false,
+            "description": "Shown on the trigger when nothing is selected."
+          },
+          {
+            "name": "searchPlaceholder",
+            "type": "string",
+            "default": "Search…",
+            "required": false,
+            "description": "Placeholder of the search input."
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "command": {
+    "exports": [
+      "Command",
+      "CommandDialog",
+      "CommandEmpty",
+      "CommandGroup",
+      "CommandInput",
+      "CommandItem",
+      "CommandList",
+      "CommandSeparator",
+      "CommandShortcut"
+    ],
+    "parts": [
+      {
+        "name": "Command",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandDialog",
+        "description": "",
+        "props": [
+          {
+            "name": "className",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "closeLabel",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "commandProps",
+            "type": "(Children & Pick<Pick<DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>, \"key\" | keyof HTMLAttributes<...>> & { ...; } & { ...; }, \"key\" | ... 1 more ... | \"asChild\"> & { ...; } & RefAttributes<...>)",
+            "default": null,
+            "required": false,
+            "description": "Props for the inner `Command`, e.g. `filter` or `loop`."
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "default": "Search for a command to run.",
+            "required": false,
+            "description": "Accessible description (visually hidden). Translate it in your app."
+          },
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "default": "Command palette",
+            "required": false,
+            "description": "Accessible title (visually hidden). Translate it in your app."
+          }
+        ]
+      },
+      {
+        "name": "CommandEmpty",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandInput",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandList",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "CommandShortcut",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "context-menu": {
+    "exports": [
+      "ContextMenu",
+      "ContextMenuCheckboxItem",
+      "ContextMenuContent",
+      "ContextMenuGroup",
+      "ContextMenuItem",
+      "ContextMenuLabel",
+      "ContextMenuRadioGroup",
+      "ContextMenuRadioItem",
+      "ContextMenuSeparator",
+      "ContextMenuShortcut",
+      "ContextMenuSub",
+      "ContextMenuSubContent",
+      "ContextMenuSubTrigger",
+      "ContextMenuTrigger"
+    ],
+    "parts": [
+      {
+        "name": "ContextMenu",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuCheckboxItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuItem",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\"",
+            "values": [
+              "\"default\"",
+              "\"destructive\""
+            ],
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ContextMenuLabel",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ContextMenuRadioGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuRadioItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuShortcut",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuSub",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuSubContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ContextMenuSubTrigger",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ContextMenuTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "date-picker": {
+    "exports": [
+      "DatePicker",
+      "DateRangePicker"
+    ],
+    "parts": [
+      {
+        "name": "DatePicker",
+        "description": "Single-date picker: a button that opens a Calendar in a Popover.",
+        "props": [
+          {
+            "name": "aria-invalid",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "aria-label",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "defaultValue",
+            "type": "Date",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabledDays",
+            "type": "Matcher | Matcher[]",
+            "default": null,
+            "required": false,
+            "description": "Days that cannot be picked, e.g. `{ before: new Date() }`."
+          },
+          {
+            "name": "format",
+            "type": "string",
+            "default": "PPP",
+            "required": false,
+            "description": "date-fns format string for the trigger label."
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "locale",
+            "type": "Locale",
+            "default": null,
+            "required": false,
+            "description": "date-fns locale, used for the label and the calendar."
+          },
+          {
+            "name": "onValueChange",
+            "type": "((date: Date) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "default": "Pick a date",
+            "required": false,
+            "description": "Shown on the trigger when nothing is picked."
+          },
+          {
+            "name": "value",
+            "type": "Date",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "DateRangePicker",
+        "description": "Date-range picker showing two months side by side.",
+        "props": [
+          {
+            "name": "aria-invalid",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "aria-label",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "defaultValue",
+            "type": "DateRange",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabledDays",
+            "type": "Matcher | Matcher[]",
+            "default": null,
+            "required": false,
+            "description": "Days that cannot be picked, e.g. `{ before: new Date() }`."
+          },
+          {
+            "name": "format",
+            "type": "string",
+            "default": "LLL d, y",
+            "required": false,
+            "description": "date-fns format string for the trigger label."
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "locale",
+            "type": "Locale",
+            "default": null,
+            "required": false,
+            "description": "date-fns locale, used for the label and the calendar."
+          },
+          {
+            "name": "numberOfMonths",
+            "type": "number",
+            "default": "2",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "onValueChange",
+            "type": "((range: DateRange) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "default": "Pick a date range",
+            "required": false,
+            "description": "Shown on the trigger when nothing is picked."
+          },
+          {
+            "name": "value",
+            "type": "DateRange",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "dialog": {
+    "exports": [
+      "Dialog",
+      "DialogClose",
+      "DialogContent",
+      "DialogDescription",
+      "DialogFooter",
+      "DialogHeader",
+      "DialogOverlay",
+      "DialogPortal",
+      "DialogTitle",
+      "DialogTrigger",
+      "dialogContentVariants"
+    ],
+    "parts": [
+      {
+        "name": "Dialog",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogClose",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogContent",
+        "description": "",
+        "props": [
+          {
+            "name": "closeLabel",
+            "type": "string",
+            "default": "Close",
+            "required": false,
+            "description": "Accessible name of the corner close button (translate it in your app)."
+          },
+          {
+            "name": "container",
+            "type": "Element | DocumentFragment | null",
+            "default": null,
+            "required": false,
+            "description": "Element to portal into (defaults to `document.body`)."
+          },
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"sm\" | \"lg\" | \"md\" | \"xl\" | \"full\" | null",
+            "default": "md",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "DialogDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogOverlay",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogPortal",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogTitle",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DialogTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "drawer": {
+    "exports": [
+      "Drawer",
+      "DrawerClose",
+      "DrawerContent",
+      "DrawerDescription",
+      "DrawerFooter",
+      "DrawerHeader",
+      "DrawerOverlay",
+      "DrawerPortal",
+      "DrawerTitle",
+      "DrawerTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Drawer",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerClose",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerContent",
+        "description": "",
+        "props": [
+          {
+            "name": "container",
+            "type": "Element | DocumentFragment | null",
+            "default": null,
+            "required": false,
+            "description": "Element to portal into (defaults to `document.body`)."
+          },
+          {
+            "name": "showHandle",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": "Show the drag handle on bottom drawers."
+          }
+        ]
+      },
+      {
+        "name": "DrawerDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerOverlay",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerPortal",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerTitle",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DrawerTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "dropdown-menu": {
+    "exports": [
+      "DropdownMenu",
+      "DropdownMenuCheckboxItem",
+      "DropdownMenuContent",
+      "DropdownMenuGroup",
+      "DropdownMenuItem",
+      "DropdownMenuLabel",
+      "DropdownMenuRadioGroup",
+      "DropdownMenuRadioItem",
+      "DropdownMenuSeparator",
+      "DropdownMenuShortcut",
+      "DropdownMenuSub",
+      "DropdownMenuSubContent",
+      "DropdownMenuSubTrigger",
+      "DropdownMenuTrigger"
+    ],
+    "parts": [
+      {
+        "name": "DropdownMenu",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuCheckboxItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuItem",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\"",
+            "values": [
+              "\"default\"",
+              "\"destructive\""
+            ],
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "DropdownMenuLabel",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "DropdownMenuRadioGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuRadioItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuShortcut",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuSub",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuSubContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "DropdownMenuSubTrigger",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "DropdownMenuTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "empty": {
+    "exports": [
+      "Empty",
+      "EmptyContent",
+      "EmptyDescription",
+      "EmptyHeader",
+      "EmptyMedia",
+      "emptyMediaVariants",
+      "EmptyTitle"
+    ],
+    "parts": [
+      {
+        "name": "Empty",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "EmptyContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "EmptyDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "EmptyHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "EmptyMedia",
+        "description": "",
+        "props": [
+          {
+            "name": "variant",
+            "type": "\"default\" | \"icon\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "EmptyTitle",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "field": {
+    "exports": [
+      "Field",
+      "FieldContent",
+      "FieldDescription",
+      "FieldError",
+      "FieldGroup",
+      "FieldLabel",
+      "FieldLegend",
+      "FieldSeparator",
+      "FieldSet",
+      "FieldTitle",
+      "fieldVariants"
+    ],
+    "parts": [
+      {
+        "name": "Field",
+        "description": "One form control with its label, description and error. Set `data-invalid` to show the error state.",
+        "props": [
+          {
+            "name": "orientation",
+            "type": "\"vertical\" | \"horizontal\" | \"responsive\" | null",
+            "default": "vertical",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "FieldContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldError",
+        "description": "Error text. Pass `children`, or `errors` (e.g. from react-hook-form or a schema validator).",
+        "props": [
+          {
+            "name": "errors",
+            "type": "({ message?: string; })[] | undefined",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "FieldGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldLabel",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldLegend",
+        "description": "",
+        "props": [
+          {
+            "name": "variant",
+            "type": "\"label\" | \"legend\"",
+            "values": [
+              "\"label\"",
+              "\"legend\""
+            ],
+            "default": "legend",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "FieldSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldSet",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FieldTitle",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "file-picker": {
+    "exports": [
+      "FilePicker",
+      "FilePickerDropzone",
+      "FilePickerItem",
+      "FilePickerList",
+      "formatBytes",
+      "useFilePicker"
+    ],
+    "parts": [
+      {
+        "name": "FilePicker",
+        "description": "File selection state + a hidden `<input type=\"file\">`. Compose with Dropzone, List and Item.",
+        "props": [
+          {
+            "name": "accept",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Allowed types, as in `<input accept>`. Enforced for drops too."
+          },
+          {
+            "name": "defaultValue",
+            "type": "File[]",
+            "default": "[]",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "maxFiles",
+            "type": "number",
+            "default": null,
+            "required": false,
+            "description": "Maximum number of files kept (with `multiple`)."
+          },
+          {
+            "name": "maxSize",
+            "type": "number",
+            "default": null,
+            "required": false,
+            "description": "Maximum size per file, in bytes."
+          },
+          {
+            "name": "multiple",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Name for the hidden input, for native form posts."
+          },
+          {
+            "name": "onReject",
+            "type": "((rejections: FileRejection[]) => void)",
+            "default": null,
+            "required": false,
+            "description": "Called with files that were dropped or picked but not accepted."
+          },
+          {
+            "name": "onValueChange",
+            "type": "((files: File[]) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "value",
+            "type": "File[]",
+            "default": null,
+            "required": false,
+            "description": "Selected files (controlled)."
+          }
+        ]
+      },
+      {
+        "name": "FilePickerDropzone",
+        "description": "Click, keyboard or drag-and-drop target. Pass children to replace the default content.",
+        "props": [
+          {
+            "name": "description",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": "Hint under the title, e.g. \"PDF up to 10 MB\"."
+          }
+        ]
+      },
+      {
+        "name": "FilePickerItem",
+        "description": "",
+        "props": [
+          {
+            "name": "file",
+            "type": "File",
+            "default": null,
+            "required": true,
+            "description": ""
+          },
+          {
+            "name": "error",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": "Error message, e.g. a failed upload."
+          },
+          {
+            "name": "onRemove",
+            "type": "((file: File) => void)",
+            "default": null,
+            "required": false,
+            "description": "Defaults to removing the file from the picker."
+          },
+          {
+            "name": "progress",
+            "type": "number",
+            "default": null,
+            "required": false,
+            "description": "0–100 upload progress; shows a progress bar while below 100."
+          },
+          {
+            "name": "removeLabel",
+            "type": "string",
+            "default": "Remove",
+            "required": false,
+            "description": "Accessible name prefix of the remove button (translate it in your app)."
+          }
+        ]
+      },
+      {
+        "name": "FilePickerList",
+        "description": "Renders `children(file)` for each selected file, or a FilePickerItem per file by default.",
+        "props": []
+      },
+      {
+        "name": "formatBytes",
+        "description": "`1536` → `\"1.5 KB\"`.",
+        "props": []
+      }
+    ]
+  },
+  "form": {
+    "exports": [
+      "Form",
+      "FormControl",
+      "FormDescription",
+      "FormField",
+      "FormItem",
+      "FormLabel",
+      "FormMessage",
+      "useFormField"
+    ],
+    "parts": [
+      {
+        "name": "FormControl",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FormDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FormField",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FormItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FormLabel",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "FormMessage",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "hover-card": {
+    "exports": [
+      "HoverCard",
+      "HoverCardContent",
+      "HoverCardTrigger"
+    ],
+    "parts": [
+      {
+        "name": "HoverCard",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "HoverCardContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "HoverCardTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "icon": {
+    "exports": [
+      "Icon",
+      "iconVariants"
+    ],
+    "parts": [
+      {
+        "name": "Icon",
+        "description": "Font Awesome icon sized with the design-system scale.\nImport icons from `@fortawesome/free-solid-svg-icons` (tree-shaken per icon).",
+        "props": [
+          {
+            "name": "icon",
+            "type": "IconDefinition",
+            "default": null,
+            "required": true,
+            "description": ""
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Accessible name. Without it the icon is decorative (`aria-hidden`)."
+          },
+          {
+            "name": "size",
+            "type": "\"xs\" | \"sm\" | \"lg\" | \"md\" | \"xl\" | null",
+            "default": "md",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "input-group": {
+    "exports": [
+      "InputGroup",
+      "InputGroupAddon",
+      "inputGroupAddonVariants",
+      "InputGroupButton",
+      "InputGroupInput",
+      "InputGroupText",
+      "InputGroupTextarea"
+    ],
+    "parts": [
+      {
+        "name": "InputGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "InputGroupAddon",
+        "description": "",
+        "props": [
+          {
+            "name": "align",
+            "type": "\"inline-start\" | \"inline-end\" | \"block-start\" | \"block-end\" | null",
+            "default": "inline-start",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "InputGroupButton",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Render the child element (e.g. a router `<Link>`) with button styles."
+          },
+          {
+            "name": "loading",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Shows a spinner and disables the button."
+          },
+          {
+            "name": "size",
+            "type": "\"xs\" | \"sm\" | \"icon-xs\" | \"icon-sm\" | null",
+            "default": "xs",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "ghost",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "InputGroupInput",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "InputGroupText",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "InputGroupTextarea",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "input-otp": {
+    "exports": [
+      "InputOTP",
+      "InputOTPGroup",
+      "InputOTPSeparator",
+      "InputOTPSlot"
+    ],
+    "parts": [
+      {
+        "name": "InputOTP",
+        "description": "",
+        "props": [
+          {
+            "name": "containerClassName",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "InputOTPGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "InputOTPSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "InputOTPSlot",
+        "description": "",
+        "props": [
+          {
+            "name": "index",
+            "type": "number",
+            "default": null,
+            "required": true,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "input": {
+    "exports": [
+      "Input"
+    ],
+    "parts": [
+      {
+        "name": "Input",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "item": {
+    "exports": [
+      "Item",
+      "ItemActions",
+      "ItemContent",
+      "ItemDescription",
+      "ItemFooter",
+      "ItemGroup",
+      "ItemHeader",
+      "ItemMedia",
+      "itemMediaVariants",
+      "ItemSeparator",
+      "ItemTitle",
+      "itemVariants"
+    ],
+    "parts": [
+      {
+        "name": "Item",
+        "description": "A list row: media, title, description and actions. Use `asChild` to make the whole row a link.",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"outline\" | \"muted\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ItemActions",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemMedia",
+        "description": "",
+        "props": [
+          {
+            "name": "variant",
+            "type": "\"image\" | \"default\" | \"icon\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ItemSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ItemTitle",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "kbd": {
+    "exports": [
+      "Kbd",
+      "KbdGroup"
+    ],
+    "parts": [
+      {
+        "name": "Kbd",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "KbdGroup",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "label": {
+    "exports": [
+      "Label"
+    ],
+    "parts": [
+      {
+        "name": "Label",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "menubar": {
+    "exports": [
+      "Menubar",
+      "MenubarCheckboxItem",
+      "MenubarContent",
+      "MenubarGroup",
+      "MenubarItem",
+      "MenubarLabel",
+      "MenubarMenu",
+      "MenubarPortal",
+      "MenubarRadioGroup",
+      "MenubarRadioItem",
+      "MenubarSeparator",
+      "MenubarShortcut",
+      "MenubarSub",
+      "MenubarSubContent",
+      "MenubarSubTrigger",
+      "MenubarTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Menubar",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarCheckboxItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarItem",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\"",
+            "values": [
+              "\"default\"",
+              "\"destructive\""
+            ],
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "MenubarLabel",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "MenubarMenu",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarPortal",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarRadioGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarRadioItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarShortcut",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarSub",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarSubContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "MenubarSubTrigger",
+        "description": "",
+        "props": [
+          {
+            "name": "inset",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "MenubarTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "modal": {
+    "exports": [
+      "Modal"
+    ],
+    "parts": [
+      {
+        "name": "Modal",
+        "description": "One-line modal: a `Dialog` with title, description, scrollable body and footer wired up.\nReach for the composable `Dialog` parts when you need a custom layout.",
+        "props": [
+          {
+            "name": "title",
+            "type": "ReactNode",
+            "default": null,
+            "required": true,
+            "description": "Heading of the modal; also its accessible name."
+          },
+          {
+            "name": "bodyClassName",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Class for the scrollable body."
+          },
+          {
+            "name": "className",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Class for the dialog content box."
+          },
+          {
+            "name": "closeLabel",
+            "type": "string",
+            "default": null,
+            "required": false,
+            "description": "Accessible name of the corner close button (translate it in your app)."
+          },
+          {
+            "name": "container",
+            "type": "Element | DocumentFragment | null",
+            "default": null,
+            "required": false,
+            "description": "Element to portal into (defaults to `document.body`)."
+          },
+          {
+            "name": "contentProps",
+            "type": "Omit<DialogContentProps, \"children\" | \"size\" | \"container\" | \"closeLabel\" | \"showCloseButton\">",
+            "default": null,
+            "required": false,
+            "description": "Extra props for the underlying `DialogContent` (e.g. `onInteractOutside`)."
+          },
+          {
+            "name": "description",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": "Supporting text under the title; also its accessible description."
+          },
+          {
+            "name": "footer",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": "Actions row (usually buttons), right-aligned on wide screens."
+          },
+          {
+            "name": "hideHeader",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": "Visually hide the title and description while keeping them for screen readers."
+          },
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"sm\" | \"lg\" | \"md\" | \"xl\" | \"full\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "trigger",
+            "type": "ReactNode",
+            "default": null,
+            "required": false,
+            "description": "Element that opens the modal (rendered with `asChild`, so pass a single element such as a `<Button>`)."
+          }
+        ]
+      }
+    ]
+  },
+  "native-select": {
+    "exports": [
+      "NativeSelect",
+      "NativeSelectOptGroup",
+      "NativeSelectOption"
+    ],
+    "parts": [
+      {
+        "name": "NativeSelect",
+        "description": "Styled native `<select>`: best on mobile and in plain HTML forms.",
+        "props": []
+      },
+      {
+        "name": "NativeSelectOptGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NativeSelectOption",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "navigation-menu": {
+    "exports": [
+      "NavigationMenu",
+      "NavigationMenuContent",
+      "NavigationMenuIndicator",
+      "NavigationMenuItem",
+      "NavigationMenuLink",
+      "NavigationMenuList",
+      "NavigationMenuTrigger",
+      "navigationMenuTriggerStyle",
+      "NavigationMenuViewport"
+    ],
+    "parts": [
+      {
+        "name": "NavigationMenu",
+        "description": "",
+        "props": [
+          {
+            "name": "viewport",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": "Render submenus in a shared animated viewport (default) or inline under each trigger."
+          }
+        ]
+      },
+      {
+        "name": "NavigationMenuContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuIndicator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuLink",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuList",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuTrigger",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "NavigationMenuViewport",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "pagination": {
+    "exports": [
+      "Pagination",
+      "PaginationContent",
+      "PaginationEllipsis",
+      "PaginationItem",
+      "PaginationLink",
+      "PaginationNext",
+      "PaginationPrevious"
+    ],
+    "parts": [
+      {
+        "name": "Pagination",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PaginationContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PaginationEllipsis",
+        "description": "",
+        "props": [
+          {
+            "name": "label",
+            "type": "string",
+            "default": "More pages",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "PaginationItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PaginationLink",
+        "description": "",
+        "props": [
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "icon",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "PaginationNext",
+        "description": "",
+        "props": [
+          {
+            "name": "ariaLabel",
+            "type": "string",
+            "default": "Go to next page",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Next",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "PaginationPrevious",
+        "description": "",
+        "props": [
+          {
+            "name": "ariaLabel",
+            "type": "string",
+            "default": "Go to previous page",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Previous",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "popover": {
+    "exports": [
+      "Popover",
+      "PopoverAnchor",
+      "PopoverContent",
+      "PopoverTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Popover",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PopoverAnchor",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PopoverContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "PopoverTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "progress": {
+    "exports": [
+      "Progress"
+    ],
+    "parts": [
+      {
+        "name": "Progress",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "radio-group": {
+    "exports": [
+      "RadioGroup",
+      "RadioGroupItem"
+    ],
+    "parts": [
+      {
+        "name": "RadioGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "RadioGroupItem",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "resizable": {
+    "exports": [
+      "ResizableHandle",
+      "ResizablePanel",
+      "ResizablePanelGroup"
+    ],
+    "parts": [
+      {
+        "name": "ResizableHandle",
+        "description": "",
+        "props": [
+          {
+            "name": "withHandle",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Show a visible grip in the middle of the divider."
+          }
+        ]
+      },
+      {
+        "name": "ResizablePanel",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ResizablePanelGroup",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "scroll-area": {
+    "exports": [
+      "ScrollArea",
+      "ScrollBar"
+    ],
+    "parts": [
+      {
+        "name": "ScrollArea",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "ScrollBar",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "select": {
+    "exports": [
+      "Select",
+      "SelectContent",
+      "SelectGroup",
+      "SelectItem",
+      "SelectLabel",
+      "SelectScrollDownButton",
+      "SelectScrollUpButton",
+      "SelectSeparator",
+      "SelectTrigger",
+      "SelectValue"
+    ],
+    "parts": [
+      {
+        "name": "Select",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectLabel",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectScrollDownButton",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectScrollUpButton",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SelectTrigger",
+        "description": "",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\"",
+            "values": [
+              "\"default\"",
+              "\"sm\""
+            ],
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SelectValue",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "separator": {
+    "exports": [
+      "Separator"
+    ],
+    "parts": [
+      {
+        "name": "Separator",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "sheet": {
+    "exports": [
+      "Sheet",
+      "SheetClose",
+      "SheetContent",
+      "sheetContentVariants",
+      "SheetDescription",
+      "SheetFooter",
+      "SheetHeader",
+      "SheetOverlay",
+      "SheetPortal",
+      "SheetTitle",
+      "SheetTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Sheet",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetClose",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetContent",
+        "description": "",
+        "props": [
+          {
+            "name": "closeLabel",
+            "type": "string",
+            "default": "Close",
+            "required": false,
+            "description": "Accessible name of the corner close button (translate it in your app)."
+          },
+          {
+            "name": "container",
+            "type": "Element | DocumentFragment | null",
+            "default": null,
+            "required": false,
+            "description": "Element to portal into (defaults to `document.body`)."
+          },
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "side",
+            "type": "\"left\" | \"right\" | \"top\" | \"bottom\" | null",
+            "default": "right",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SheetDescription",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetOverlay",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetPortal",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetTitle",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SheetTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "sidebar": {
+    "exports": [
+      "Sidebar",
+      "SidebarContent",
+      "SidebarFooter",
+      "SidebarGroup",
+      "SidebarGroupAction",
+      "SidebarGroupContent",
+      "SidebarGroupLabel",
+      "SidebarHeader",
+      "SidebarInput",
+      "SidebarInset",
+      "SidebarMenu",
+      "SidebarMenuAction",
+      "SidebarMenuBadge",
+      "SidebarMenuButton",
+      "sidebarMenuButtonVariants",
+      "SidebarMenuItem",
+      "SidebarMenuSkeleton",
+      "SidebarMenuSub",
+      "SidebarMenuSubButton",
+      "SidebarMenuSubItem",
+      "SidebarProvider",
+      "SidebarRail",
+      "SidebarSeparator",
+      "SidebarTrigger",
+      "useSidebar"
+    ],
+    "parts": [
+      {
+        "name": "Sidebar",
+        "description": "",
+        "props": [
+          {
+            "name": "collapsible",
+            "type": "\"none\" | \"icon\" | \"offcanvas\"",
+            "values": [
+              "\"none\"",
+              "\"icon\"",
+              "\"offcanvas\""
+            ],
+            "default": "offcanvas",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "mobileDescription",
+            "type": "string",
+            "default": "Displays the mobile sidebar.",
+            "required": false,
+            "description": "Screen-reader description of the mobile sheet (translate it in your app)."
+          },
+          {
+            "name": "mobileTitle",
+            "type": "string",
+            "default": "Sidebar",
+            "required": false,
+            "description": "Screen-reader title of the mobile sheet (translate it in your app)."
+          },
+          {
+            "name": "side",
+            "type": "\"left\" | \"right\"",
+            "values": [
+              "\"left\"",
+              "\"right\""
+            ],
+            "default": "left",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"inset\" | \"sidebar\" | \"floating\"",
+            "values": [
+              "\"inset\"",
+              "\"sidebar\"",
+              "\"floating\""
+            ],
+            "default": "sidebar",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarGroup",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarGroupAction",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarGroupContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarGroupLabel",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarInput",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarInset",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarMenu",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarMenuAction",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "showOnHover",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarMenuBadge",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarMenuButton",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\" | \"lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "tooltip",
+            "type": "string | (TooltipContentProps & RefAttributes<HTMLDivElement>)",
+            "default": null,
+            "required": false,
+            "description": "Shown beside the button when the sidebar is collapsed to icons."
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"outline\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarMenuItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarMenuSkeleton",
+        "description": "",
+        "props": [
+          {
+            "name": "showIcon",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarMenuSub",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarMenuSubButton",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "size",
+            "type": "\"sm\" | \"md\"",
+            "values": [
+              "\"sm\"",
+              "\"md\""
+            ],
+            "default": "md",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarMenuSubItem",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarProvider",
+        "description": "",
+        "props": [
+          {
+            "name": "defaultOpen",
+            "type": "boolean",
+            "default": "true",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "keyboardShortcut",
+            "type": "string | null",
+            "default": "b",
+            "required": false,
+            "description": "Ctrl/Cmd + this key toggles the sidebar. `null` disables the shortcut."
+          },
+          {
+            "name": "onOpenChange",
+            "type": "((open: boolean) => void)",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "open",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarRail",
+        "description": "",
+        "props": [
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Toggle sidebar",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "SidebarSeparator",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "SidebarTrigger",
+        "description": "",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Render the child element (e.g. a router `<Link>`) with button styles."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Toggle sidebar",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "loading",
+            "type": "boolean",
+            "default": null,
+            "required": false,
+            "description": "Shows a spinner and disables the button."
+          },
+          {
+            "name": "size",
+            "type": "\"default\" | \"xs\" | \"sm\" | \"lg\" | \"icon\" | \"icon-xs\" | \"icon-sm\" | \"icon-lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "skeleton": {
+    "exports": [
+      "Skeleton"
+    ],
+    "parts": [
+      {
+        "name": "Skeleton",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "slider": {
+    "exports": [
+      "Slider"
+    ],
+    "parts": [
+      {
+        "name": "Slider",
+        "description": "",
+        "props": [
+          {
+            "name": "thumbLabels",
+            "type": "string[]",
+            "default": null,
+            "required": false,
+            "description": "Accessible name per thumb, e.g. `['Minimum price', 'Maximum price']` for a range."
+          }
+        ]
+      }
+    ]
+  },
+  "spinner": {
+    "exports": [
+      "Spinner"
+    ],
+    "parts": [
+      {
+        "name": "Spinner",
+        "description": "Spinning Font Awesome loader. Pass `label=\"\"` when the surrounding control already announces loading.",
+        "props": [
+          {
+            "name": "label",
+            "type": "string",
+            "default": "Loading",
+            "required": false,
+            "description": "Accessible name. Without it the icon is decorative (`aria-hidden`)."
+          },
+          {
+            "name": "size",
+            "type": "\"xs\" | \"sm\" | \"lg\" | \"md\" | \"xl\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "switch": {
+    "exports": [
+      "Switch"
+    ],
+    "parts": [
+      {
+        "name": "Switch",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "table": {
+    "exports": [
+      "Table",
+      "TableBody",
+      "TableCaption",
+      "TableCell",
+      "TableFooter",
+      "TableHead",
+      "TableHeader",
+      "TableRow"
+    ],
+    "parts": [
+      {
+        "name": "Table",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableBody",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableCaption",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableCell",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableFooter",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableHead",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableHeader",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TableRow",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "tabs": {
+    "exports": [
+      "Tabs",
+      "TabsContent",
+      "TabsList",
+      "TabsTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Tabs",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TabsContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TabsList",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TabsTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "textarea": {
+    "exports": [
+      "Textarea"
+    ],
+    "parts": [
+      {
+        "name": "Textarea",
+        "description": "",
+        "props": []
+      }
+    ]
+  },
+  "toaster": {
+    "exports": [
+      "toast",
+      "Toaster"
+    ],
+    "parts": [
+      {
+        "name": "Toaster",
+        "description": "App-wide toast host (sonner) themed with the design tokens and Font Awesome icons.\nRender once near the root, then call `toast('Saved')`, `toast.success(...)`, `toast.error(...)`.",
+        "props": []
+      }
+    ]
+  },
+  "toggle-group": {
+    "exports": [
+      "ToggleGroup",
+      "ToggleGroupItem"
+    ],
+    "parts": [
+      {
+        "name": "ToggleGroup",
+        "description": "",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\" | \"lg\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"outline\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "ToggleGroupItem",
+        "description": "",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\" | \"lg\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"outline\" | null",
+            "default": null,
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "toggle": {
+    "exports": [
+      "Toggle",
+      "toggleVariants"
+    ],
+    "parts": [
+      {
+        "name": "Toggle",
+        "description": "",
+        "props": [
+          {
+            "name": "size",
+            "type": "\"default\" | \"sm\" | \"lg\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"outline\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  "tooltip": {
+    "exports": [
+      "Tooltip",
+      "TooltipContent",
+      "TooltipProvider",
+      "TooltipTrigger"
+    ],
+    "parts": [
+      {
+        "name": "Tooltip",
+        "description": "Self-contained tooltip: wraps its own provider so it works without app-level setup.",
+        "props": []
+      },
+      {
+        "name": "TooltipContent",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TooltipProvider",
+        "description": "",
+        "props": []
+      },
+      {
+        "name": "TooltipTrigger",
+        "description": "",
+        "props": []
+      }
+    ]
+  }
+}

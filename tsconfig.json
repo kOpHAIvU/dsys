@@ -20,5 +20,5 @@
     },
     "types": ["vitest/globals", "@testing-library/jest-dom"]
   },
-  "include": ["src", "playground", "test", "*.config.ts"]
+  "include": ["src", "site", "test", "*.config.ts"]
 }

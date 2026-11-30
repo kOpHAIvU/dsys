@@ -2,17 +2,30 @@ import {
   faArrowRight,
   faEllipsis,
   faFloppyDisk,
-  faMoon,
+  faInbox,
   faPlus,
   faRightFromBracket,
-  faSun,
   faTrashCan,
   faUser,
 } from '@fortawesome/free-solid-svg-icons';
-import { ReactNode, useEffect, useState } from 'react';
+import { useState } from 'react';
 
 import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
   Alert,
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+  AspectRatio,
   AlertDescription,
   AlertTitle,
   Avatar,
@@ -27,6 +40,15 @@ import {
   CardHeader,
   CardTitle,
   Checkbox,
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+  ContextMenu,
+  ContextMenuContent,
+  ContextMenuItem,
+  ContextMenuSeparator,
+  ContextMenuShortcut,
+  ContextMenuTrigger,
   Dialog,
   DialogClose,
   DialogContent,
@@ -35,6 +57,14 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
@@ -42,19 +72,39 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
+  Empty,
+  EmptyContent,
+  EmptyDescription,
+  EmptyHeader,
+  EmptyMedia,
+  EmptyTitle,
+  HoverCard,
+  HoverCardContent,
+  HoverCardTrigger,
   Icon,
   Input,
+  Kbd,
+  KbdGroup,
   Label,
+  Modal,
   Popover,
   PopoverContent,
   PopoverTrigger,
   Progress,
+  ScrollArea,
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
   Separator,
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetFooter,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
   Skeleton,
   Spinner,
   Switch,
@@ -70,45 +120,32 @@ import {
   TabsTrigger,
   Textarea,
   toast,
-  Toaster,
   Tooltip,
   TooltipContent,
   TooltipTrigger,
 } from '@/index';
 
-function Section({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <section className="space-y-3">
-      <h2 className="text-sm font-semibold tracking-wide text-muted-foreground uppercase">{title}</h2>
-      <div className="flex flex-wrap items-start gap-3">{children}</div>
-    </section>
-  );
-}
+import { DataDemo } from './data-demo';
+import { FormsDemo } from './forms-demo';
+import { NavigationDemo } from './navigation-demo';
+import { Section } from './section';
 
 const DOCUMENTS = [
   { name: 'Contract.pdf', owner: 'You', status: 'Signed' },
-  { name: 'Invoice-0042.pdf', owner: 'Linh', status: 'Pending' },
-  { name: 'Roadmap.pdf', owner: 'Minh', status: 'Draft' },
+  { name: 'Invoice-0042.pdf', owner: 'Gia Bao', status: 'Pending' },
+  { name: 'Roadmap.pdf', owner: 'Pepe', status: 'Draft' },
 ];
 
-export function App() {
-  const [dark, setDark] = useState(false);
+/** Every component on one page: quick visual regression check in light and dark. */
+export function KitchenSink() {
   const [progress, setProgress] = useState(35);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark);
-  }, [dark]);
+  const [modalOpen, setModalOpen] = useState(false);
 
   return (
-    <div className="mx-auto max-w-5xl space-y-10 p-8">
-      <header className="flex items-center justify-between">
-        <div>
-          <h1 className="text-2xl font-bold">@vulh/dsys</h1>
-          <p className="text-sm text-muted-foreground">shadcn/ui + Tailwind v4 + Font Awesome</p>
-        </div>
-        <Button variant="outline" size="icon" aria-label="Toggle theme" onClick={() => setDark((d) => !d)}>
-          <Icon icon={dark ? faSun : faMoon} />
-        </Button>
+    <div className="space-y-10">
+      <header>
+        <h1 className="text-3xl font-bold tracking-tight">Kitchen sink</h1>
+        <p className="mt-2 text-muted-foreground">Every component on one page. Toggle the theme to check dark mode.</p>
       </header>
 
       <Section title="Button">
@@ -269,6 +306,203 @@ export function App() {
         </Button>
       </Section>
 
+      <Section title="Modal & dialog sizes">
+        <Modal
+          trigger={<Button variant="outline">One-line modal</Button>}
+          title="Rename document"
+          description="The new name is visible to everyone with access."
+          footer={<Button onClick={() => toast.success('Renamed')}>Save</Button>}
+        >
+          <div className="grid gap-2">
+            <Label htmlFor="rename">Name</Label>
+            <Input id="rename" defaultValue="Contract.pdf" />
+          </div>
+        </Modal>
+        {(['sm', 'md', 'lg', 'xl', 'full'] as const).map((size) => (
+          <Modal
+            key={size}
+            size={size}
+            trigger={<Button variant="ghost">Size {size}</Button>}
+            title={`Size: ${size}`}
+            description="Long content scrolls inside the body."
+          >
+            {Array.from({ length: 30 }, (_, i) => (
+              <p key={i} className="py-1">
+                Paragraph {i + 1}
+              </p>
+            ))}
+          </Modal>
+        ))}
+        <Button variant="secondary" onClick={() => setModalOpen(true)}>
+          Controlled modal
+        </Button>
+        <Modal
+          open={modalOpen}
+          onOpenChange={setModalOpen}
+          title="Controlled"
+          hideHeader
+          footer={<Button onClick={() => setModalOpen(false)}>Done</Button>}
+        >
+          Header hidden visually, still announced to screen readers.
+        </Modal>
+        <AlertDialog>
+          <AlertDialogTrigger asChild>
+            <Button variant="destructive">
+              <Icon icon={faTrashCan} /> Delete file
+            </Button>
+          </AlertDialogTrigger>
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>Delete “Contract.pdf”?</AlertDialogTitle>
+              <AlertDialogDescription>This permanently removes the file and its signatures.</AlertDialogDescription>
+            </AlertDialogHeader>
+            <AlertDialogFooter>
+              <AlertDialogCancel>Cancel</AlertDialogCancel>
+              <AlertDialogAction variant="destructive" onClick={() => toast('Deleted')}>
+                Delete
+              </AlertDialogAction>
+            </AlertDialogFooter>
+          </AlertDialogContent>
+        </AlertDialog>
+      </Section>
+
+      <Section title="Sheet & drawer">
+        {(['top', 'right', 'bottom', 'left'] as const).map((side) => (
+          <Sheet key={side}>
+            <SheetTrigger asChild>
+              <Button variant="outline">Sheet {side}</Button>
+            </SheetTrigger>
+            <SheetContent side={side}>
+              <SheetHeader>
+                <SheetTitle>Filters</SheetTitle>
+                <SheetDescription>Narrow the document list.</SheetDescription>
+              </SheetHeader>
+              <div className="flex items-center gap-2 px-4">
+                <Checkbox id={`signed-${side}`} />
+                <Label htmlFor={`signed-${side}`}>Signed only</Label>
+              </div>
+              <SheetFooter>
+                <Button>Apply</Button>
+              </SheetFooter>
+            </SheetContent>
+          </Sheet>
+        ))}
+        <Drawer>
+          <DrawerTrigger asChild>
+            <Button variant="outline">Drawer</Button>
+          </DrawerTrigger>
+          <DrawerContent>
+            <div className="mx-auto w-full max-w-sm">
+              <DrawerHeader>
+                <DrawerTitle>Share document</DrawerTitle>
+                <DrawerDescription>Drag down or press Esc to close.</DrawerDescription>
+              </DrawerHeader>
+              <DrawerFooter>
+                <Button onClick={() => toast('Link copied')}>Copy link</Button>
+                <DrawerClose asChild>
+                  <Button variant="outline">Cancel</Button>
+                </DrawerClose>
+              </DrawerFooter>
+            </div>
+          </DrawerContent>
+        </Drawer>
+      </Section>
+
+      <Section title="Hover card & context menu">
+        <HoverCard>
+          <HoverCardTrigger asChild>
+            <Button variant="link">@vulh</Button>
+          </HoverCardTrigger>
+          <HoverCardContent className="flex gap-3">
+            <Avatar>
+              <AvatarFallback>VL</AvatarFallback>
+            </Avatar>
+            <div className="space-y-1 text-sm">
+              <p className="font-semibold">@vulh</p>
+              <p className="text-muted-foreground">Maintainer of the dsys design system.</p>
+            </div>
+          </HoverCardContent>
+        </HoverCard>
+        <ContextMenu>
+          <ContextMenuTrigger className="flex h-24 w-64 items-center justify-center rounded-md border border-dashed text-sm text-muted-foreground">
+            Right click here
+          </ContextMenuTrigger>
+          <ContextMenuContent className="w-52">
+            <ContextMenuItem>
+              Copy <ContextMenuShortcut>⌘C</ContextMenuShortcut>
+            </ContextMenuItem>
+            <ContextMenuItem>
+              Rename <ContextMenuShortcut>F2</ContextMenuShortcut>
+            </ContextMenuItem>
+            <ContextMenuSeparator />
+            <ContextMenuItem variant="destructive">Delete</ContextMenuItem>
+          </ContextMenuContent>
+        </ContextMenu>
+      </Section>
+
+      <Section title="Accordion, collapsible & scroll area">
+        <Accordion type="single" collapsible className="w-full max-w-md">
+          <AccordionItem value="install">
+            <AccordionTrigger>How do I install dsys?</AccordionTrigger>
+            <AccordionContent>npm install @vulh/dsys, then import the styles.</AccordionContent>
+          </AccordionItem>
+          <AccordionItem value="icons">
+            <AccordionTrigger>Which icons does it use?</AccordionTrigger>
+            <AccordionContent>Font Awesome, through the Icon component.</AccordionContent>
+          </AccordionItem>
+          <AccordionItem value="disabled" disabled>
+            <AccordionTrigger>Disabled item</AccordionTrigger>
+            <AccordionContent>Hidden.</AccordionContent>
+          </AccordionItem>
+        </Accordion>
+        <Collapsible className="w-full max-w-md space-y-2">
+          <CollapsibleTrigger asChild>
+            <Button variant="ghost" size="sm">
+              Toggle details
+            </Button>
+          </CollapsibleTrigger>
+          <CollapsibleContent className="rounded-md border p-3 text-sm">
+            Collapsible content animates its height.
+          </CollapsibleContent>
+        </Collapsible>
+        <ScrollArea className="h-40 w-48 rounded-md border">
+          <div className="p-3 text-sm">
+            {Array.from({ length: 25 }, (_, i) => (
+              <p key={i} className="py-0.5">
+                v0.{i + 1}.0
+              </p>
+            ))}
+          </div>
+        </ScrollArea>
+        <div className="w-64">
+          <AspectRatio ratio={16 / 9} className="rounded-md bg-muted" />
+        </div>
+      </Section>
+
+      <Section title="Empty & kbd">
+        <Empty className="w-full max-w-md border">
+          <EmptyHeader>
+            <EmptyMedia variant="icon">
+              <Icon icon={faInbox} />
+            </EmptyMedia>
+            <EmptyTitle>No documents yet</EmptyTitle>
+            <EmptyDescription>Upload a PDF to start signing.</EmptyDescription>
+          </EmptyHeader>
+          <EmptyContent>
+            <Button>
+              <Icon icon={faPlus} /> Upload
+            </Button>
+          </EmptyContent>
+        </Empty>
+        <p className="flex items-center gap-2 text-sm text-muted-foreground">
+          Search
+          <KbdGroup>
+            <Kbd>Ctrl</Kbd>
+            <Kbd>K</Kbd>
+          </KbdGroup>
+        </p>
+      </Section>
+
       <Section title="Tabs">
         <Tabs defaultValue="recent" className="w-full max-w-md">
           <TabsList>
@@ -312,7 +546,7 @@ export function App() {
       <Section title="Feedback & display">
         <div className="flex items-center gap-3">
           <Avatar>
-            <AvatarImage src="https://i.pravatar.cc/64?img=12" alt="User" />
+            <AvatarImage src="/avatars/vu-le.svg" alt="Vu Le" />
             <AvatarFallback>VL</AvatarFallback>
           </Avatar>
           <Avatar>
@@ -337,7 +571,9 @@ export function App() {
         </div>
       </Section>
 
-      <Toaster richColors={false} />
+      <FormsDemo />
+      <NavigationDemo />
+      <DataDemo />
     </div>
   );
 }

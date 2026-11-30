@@ -17,7 +17,10 @@ description: Add or port a component to @vulh/dsys (shadcn/ui + Radix + Tailwind
    (`export { Foo, FooTrigger, fooVariants }`).
 3. **Export** it from `src/index.ts` (keep alphabetical order).
 4. **New npm dependency?** `npm i <pkg>` (runtime) and keep peers (React, Font Awesome) as peer deps only.
-5. **Playground**: add a section in `playground/App.tsx` showing every variant/size and the disabled state.
+5. **Docs**: add an entry (category, upstream link, keyboard, a11y notes) to `site/data/components.ts`, and
+   `site/examples/<name>.tsx` with 3+ exported examples (JSDoc first line = title, rest = description; keep each
+   example self-contained). Add live controls in `site/data/playgrounds.tsx` when the component has variants. Run
+   `npm run docs:props` to refresh the props tables.
 6. **Test**: add cases to `test/` (render, role/label queries, one interaction).
 7. **Registry**: add a one-line description in `scripts/generate-registry.mjs` (`DESCRIPTIONS`) and run
    `npm run registry:build`.

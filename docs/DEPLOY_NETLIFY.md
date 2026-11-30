@@ -10,7 +10,7 @@ One Netlify site serves both:
 Everything is configured in [`netlify.toml`](../netlify.toml):
 
 - **Build command:** `npm run build:site`. It regenerates `registry.json` and `public/r/*.json`, then builds the
-  playground with Vite. `public/` is copied as-is, so the registry ends up at `/r/`.
+  docs site (`site/`) with Vite. `public/` is copied as-is, so the registry ends up at `/r/`.
 - **Publish directory:** `dist-site`
 - **Node:** 22 (`NODE_VERSION`)
 - **Headers:** `/r/*` is served as JSON with `Access-Control-Allow-Origin: *` and a 5-minute cache.
@@ -87,6 +87,6 @@ curl https://<site>.netlify.app/r/button.json
 | -------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Build fails on `npm ci`                | Commit `package-lock.json`. Netlify runs `npm ci`, which needs it.                           |
 | `/r/button.json` returns 404           | Check that the publish directory is `dist-site` and the build log shows `Building registry`. |
-| Playground styles missing              | Make sure `playground/playground.css` still imports `tailwindcss` and `../styles/theme.css`. |
+| Playground styles missing              | Make sure `site/site.css` still imports `tailwindcss` and `../styles/theme.css`.             |
 | Wrong Node version                     | Set `NODE_VERSION` in `netlify.toml` or in **Site configuration → Environment variables**.   |
 | shadcn CLI can't resolve `@vulh/utils` | The `registries` key must map `@vulh` with the `{name}` placeholder exactly as shown above.  |
