@@ -1,0 +1,14 @@
+# Netlify: playground (docs) at /, shadcn registry at /r/<name>.json
+[build]
+  command = "npm run build:site"
+  publish = "dist-site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/r/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=300"

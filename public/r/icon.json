@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "icon",
+  "type": "registry:ui",
+  "title": "Icon",
+  "description": "Font Awesome icon wrapper sized with the design-system scale (xs–xl), decorative by default.",
+  "dependencies": [
+    "@fortawesome/fontawesome-svg-core",
+    "@fortawesome/react-fontawesome",
+    "class-variance-authority@^0.7.1"
+  ],
+  "registryDependencies": [
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/icon.tsx",
+      "content": "import type { IconDefinition } from '@fortawesome/fontawesome-svg-core';\nimport { FontAwesomeIcon, type FontAwesomeIconProps } from '@fortawesome/react-fontawesome';\nimport { cva, type VariantProps } from 'class-variance-authority';\n\nimport { cn } from '@/lib/utils';\n\nconst iconVariants = cva('shrink-0', {\n  variants: {\n    size: {\n      xs: 'size-3',\n      sm: 'size-3.5',\n      md: 'size-4',\n      lg: 'size-5',\n      xl: 'size-6',\n    },\n  },\n  defaultVariants: { size: 'md' },\n});\n\ntype IconProps = Omit<FontAwesomeIconProps, 'size' | 'icon'> &\n  VariantProps<typeof iconVariants> & {\n    icon: IconDefinition;\n    /** Accessible name. Without it the icon is decorative (`aria-hidden`). */\n    label?: string;\n  };\n\n/**\n * Font Awesome icon sized with the design-system scale.\n * Import icons from `@fortawesome/free-solid-svg-icons` (tree-shaken per icon).\n */\nfunction Icon({ icon, size, label, className, ...props }: IconProps) {\n  return (\n    <FontAwesomeIcon\n      data-slot=\"icon\"\n      icon={icon}\n      className={cn(iconVariants({ size }), className)}\n      aria-hidden={label ? undefined : true}\n      aria-label={label || undefined}\n      role={label ? 'img' : undefined}\n      {...props}\n    />\n  );\n}\n\nexport { Icon, iconVariants };\nexport type { IconProps };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

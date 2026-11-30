@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "avatar",
+  "type": "registry:ui",
+  "title": "Avatar",
+  "description": "Radix avatar with image, text fallback and a default Font Awesome user icon.",
+  "dependencies": [
+    "@fortawesome/free-solid-svg-icons",
+    "radix-ui@^1.8.1"
+  ],
+  "registryDependencies": [
+    "@vulh/icon",
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/avatar.tsx",
+      "content": "import { faUser } from '@fortawesome/free-solid-svg-icons';\nimport { Avatar as AvatarPrimitive } from 'radix-ui';\nimport * as React from 'react';\n\nimport { Icon } from '@/components/ui/icon';\nimport { cn } from '@/lib/utils';\n\nfunction Avatar({ className, ...props }: React.ComponentProps<typeof AvatarPrimitive.Root>) {\n  return (\n    <AvatarPrimitive.Root\n      data-slot=\"avatar\"\n      className={cn('relative flex size-8 shrink-0 overflow-hidden rounded-full', className)}\n      {...props}\n    />\n  );\n}\n\nfunction AvatarImage({ className, ...props }: React.ComponentProps<typeof AvatarPrimitive.Image>) {\n  return (\n    <AvatarPrimitive.Image data-slot=\"avatar-image\" className={cn('aspect-square size-full', className)} {...props} />\n  );\n}\n\n/** Shown while the image loads or when it fails. Defaults to a user icon when no children are given. */\nfunction AvatarFallback({ className, children, ...props }: React.ComponentProps<typeof AvatarPrimitive.Fallback>) {\n  return (\n    <AvatarPrimitive.Fallback\n      data-slot=\"avatar-fallback\"\n      className={cn(\n        'flex size-full items-center justify-center rounded-full bg-muted text-sm text-muted-foreground',\n        className,\n      )}\n      {...props}\n    >\n      {children ?? <Icon icon={faUser} size=\"sm\" />}\n    </AvatarPrimitive.Fallback>\n  );\n}\n\nexport { Avatar, AvatarFallback, AvatarImage };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

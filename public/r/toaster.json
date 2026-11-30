@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toaster",
+  "type": "registry:ui",
+  "title": "Toaster",
+  "description": "sonner toast host themed with design tokens and Font Awesome icons; re-exports toast().",
+  "dependencies": [
+    "@fortawesome/free-solid-svg-icons",
+    "sonner@^2.0.8"
+  ],
+  "registryDependencies": [
+    "@vulh/icon",
+    "@vulh/spinner"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/toaster.tsx",
+      "content": "import {\n  faCircleCheck,\n  faCircleExclamation,\n  faCircleInfo,\n  faTriangleExclamation,\n} from '@fortawesome/free-solid-svg-icons';\nimport * as React from 'react';\nimport { toast, Toaster as Sonner, type ToasterProps } from 'sonner';\n\nimport { Icon } from '@/components/ui/icon';\nimport { Spinner } from '@/components/ui/spinner';\n\n/**\n * App-wide toast host (sonner) themed with the design tokens and Font Awesome icons.\n * Render once near the root, then call `toast('Saved')`, `toast.success(...)`, `toast.error(...)`.\n */\nfunction Toaster({ theme = 'system', ...props }: ToasterProps) {\n  return (\n    <Sonner\n      theme={theme}\n      className=\"toaster group\"\n      icons={{\n        success: <Icon icon={faCircleCheck} className=\"text-success\" />,\n        info: <Icon icon={faCircleInfo} className=\"text-info\" />,\n        warning: <Icon icon={faTriangleExclamation} className=\"text-warning\" />,\n        error: <Icon icon={faCircleExclamation} className=\"text-destructive\" />,\n        loading: <Spinner label=\"\" />,\n      }}\n      style={\n        {\n          '--normal-bg': 'var(--popover)',\n          '--normal-text': 'var(--popover-foreground)',\n          '--normal-border': 'var(--border)',\n          '--border-radius': 'var(--radius)',\n        } as React.CSSProperties\n      }\n      {...props}\n    />\n  );\n}\n\nexport { toast, Toaster };\nexport type { ToasterProps };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

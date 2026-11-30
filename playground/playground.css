@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+@import '../styles/theme.css';
+
+/* The playground renders the components straight from source. */
+@source '../src';
+@source '.';

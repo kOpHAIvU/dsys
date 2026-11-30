@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "spinner",
+  "type": "registry:ui",
+  "title": "Spinner",
+  "description": "Spinning Font Awesome loader.",
+  "dependencies": [
+    "@fortawesome/free-solid-svg-icons"
+  ],
+  "registryDependencies": [
+    "@vulh/icon",
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/spinner.tsx",
+      "content": "import { faSpinner } from '@fortawesome/free-solid-svg-icons';\n\nimport { Icon, type IconProps } from '@/components/ui/icon';\nimport { cn } from '@/lib/utils';\n\n/** Spinning Font Awesome loader. Pass `label=\"\"` when the surrounding control already announces loading. */\nfunction Spinner({ className, label = 'Loading', ...props }: Omit<IconProps, 'icon'>) {\n  return (\n    <Icon\n      data-slot=\"spinner\"\n      icon={faSpinner}\n      label={label}\n      className={cn('animate-spin motion-reduce:animate-none', className)}\n      {...props}\n    />\n  );\n}\n\nexport { Spinner };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+/* Source for dist/styles.css: Tailwind + theme, precompiled against the component sources. */
+@import 'tailwindcss';
+@import './theme.css';
+@source '../src';
