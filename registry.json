@@ -268,6 +268,20 @@
       ]
     },
     {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "Radix range slider (one thumb per value).",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "spinner",
       "type": "registry:ui",
       "title": "Spinner",
@@ -361,6 +375,20 @@
       "files": [
         {
           "path": "src/components/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "typography",
+      "type": "registry:ui",
+      "title": "Typography",
+      "description": "Heading (h1–h6 with independent size scale) and Text (body copy with tone, size and weight variants).",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/typography.tsx",
           "type": "registry:ui"
         }
       ]

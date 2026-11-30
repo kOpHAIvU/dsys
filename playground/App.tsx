@@ -42,6 +42,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
+  Heading,
   Icon,
   Input,
   Label,
@@ -56,6 +57,7 @@ import {
   SelectValue,
   Separator,
   Skeleton,
+  Slider,
   Spinner,
   Switch,
   Table,
@@ -68,6 +70,7 @@ import {
   TabsContent,
   TabsList,
   TabsTrigger,
+  Text,
   Textarea,
   toast,
   Toaster,
@@ -334,6 +337,35 @@ export function App() {
             <Skeleton className="h-4 w-3/4" />
             <Skeleton className="h-4 w-1/2" />
           </div>
+        </div>
+      </Section>
+
+      <Section title="Slider">
+        <div className="w-full max-w-md space-y-4">
+          <Slider defaultValue={[40]} aria-label="Single" />
+          <Slider defaultValue={[20, 80]} aria-label="Range" />
+          <Slider defaultValue={[60]} disabled aria-label="Disabled" />
+        </div>
+      </Section>
+
+      <Section title="Typography">
+        <div className="w-full space-y-2">
+          <Heading level={1}>Heading level 1</Heading>
+          <Heading level={2}>Heading level 2</Heading>
+          <Heading level={3}>Heading level 3</Heading>
+          <Heading level={2} size="sm">
+            Level 2, size sm
+          </Heading>
+          <Text>Default body text.</Text>
+          <Text variant="muted" size="xs">
+            Muted, extra small.
+          </Text>
+          <Text variant="destructive" weight="medium">
+            Destructive, medium weight.
+          </Text>
+          <Text variant="success" asChild>
+            <span>Inline success span via asChild.</span>
+          </Text>
         </div>
       </Section>
 

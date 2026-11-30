@@ -26,6 +26,7 @@ const DESCRIPTIONS = {
   select: 'Radix select with Font Awesome chevrons and check indicator.',
   separator: 'Horizontal or vertical divider.',
   skeleton: 'Pulsing placeholder block for loading states.',
+  slider: 'Radix range slider (one thumb per value).',
   spinner: 'Spinning Font Awesome loader.',
   switch: 'Radix toggle switch.',
   table: 'Responsive table primitives.',
@@ -33,6 +34,7 @@ const DESCRIPTIONS = {
   textarea: 'Auto-growing textarea.',
   toaster: 'sonner toast host themed with design tokens and Font Awesome icons; re-exports toast().',
   tooltip: 'Self-contained Radix tooltip with arrow.',
+  typography: 'Heading (h1–h6 with independent size scale) and Text (body copy with tone, size and weight variants).',
 };
 
 const title = (name) =>

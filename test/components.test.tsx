@@ -17,7 +17,10 @@ import {
   Icon,
   Input,
   Label,
+  Heading,
+  Slider,
   Switch,
+  Text,
 } from '@/index';
 
 describe('cn', () => {
@@ -129,5 +132,33 @@ describe('Dialog', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Close' }));
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+});
+
+describe('Typography', () => {
+  it('renders a heading at the requested level', () => {
+    render(<Heading level={1}>Documents</Heading>);
+    expect(screen.getByRole('heading', { level: 1, name: 'Documents' })).toHaveAttribute('data-slot', 'heading');
+  });
+
+  it('renders Text as a paragraph, or as its child with asChild', () => {
+    render(
+      <>
+        <Text variant="muted">Body</Text>
+        <Text asChild>
+          <span>Inline</span>
+        </Text>
+      </>,
+    );
+    expect(screen.getByText('Body').tagName).toBe('P');
+    expect(screen.getByText('Body')).toHaveClass('text-muted-foreground');
+    expect(screen.getByText('Inline').tagName).toBe('SPAN');
+  });
+});
+
+describe('Slider', () => {
+  it('renders one labelled thumb per value', () => {
+    render(<Slider defaultValue={[40]} aria-label="Opacity" />);
+    expect(screen.getByRole('slider')).toHaveAttribute('aria-valuenow', '40');
   });
 });

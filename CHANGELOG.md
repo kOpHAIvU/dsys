@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add `Slider` (Radix range slider).
+- Add `Heading` (semantic `level` 1–6, independent `size`) and `Text` (`variant`, `size`, `weight`, `asChild`).
+
 ## 0.1.0
 
 - Initial release: Alert, Avatar, Badge, Button, Card, Checkbox, Dialog, DropdownMenu, Icon, Input, Label, Popover,
