@@ -18,6 +18,7 @@
   (dropzone, type/size/count validation, file list with upload progress, `formatBytes()`).
 - New `useIsMobile()` hook, also published to the registry as `use-mobile`.
 - Button: `icon-xs` size and a `data-size` attribute.
+- Button: shows a pointer cursor on hover (Tailwind v4 dropped the default `cursor: pointer` on buttons).
 - Tokens: `--chart-1` to `--chart-5` and `--sidebar-*` colors (light and dark) and a `caret-blink` animation.
 - New runtime dependencies: `vaul`, `cmdk`, `input-otp`, `react-hook-form`, `react-day-picker`, `date-fns`,
   `react-resizable-panels`, `embla-carousel-react`, `recharts`.
