@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox",
+  "type": "registry:ui",
+  "title": "Combobox",
+  "description": "Searchable single select built on Popover and Command.",
+  "dependencies": [
+    "@fortawesome/free-solid-svg-icons"
+  ],
+  "registryDependencies": [
+    "@vulh/button",
+    "@vulh/command",
+    "@vulh/icon",
+    "@vulh/popover",
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/combobox.tsx",
+      "content": "import { faCheck, faChevronDown } from '@fortawesome/free-solid-svg-icons';\nimport * as React from 'react';\n\nimport { Button } from '@/components/ui/button';\nimport { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';\nimport { Icon } from '@/components/ui/icon';\nimport { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';\nimport { cn } from '@/lib/utils';\n\ntype ComboboxOption = {\n  value: string;\n  label: string;\n  /** Extra words to match when searching. */\n  keywords?: string[];\n  disabled?: boolean;\n};\n\ntype ComboboxProps = {\n  options: ComboboxOption[];\n  value?: string;\n  defaultValue?: string;\n  onValueChange?: (value: string) => void;\n  /** Shown on the trigger when nothing is selected. */\n  placeholder?: string;\n  /** Placeholder of the search input. */\n  searchPlaceholder?: string;\n  /** Shown when the search has no match. */\n  emptyText?: React.ReactNode;\n  /** Allow clicking the selected option again to clear it. */\n  clearable?: boolean;\n  disabled?: boolean;\n  id?: string;\n  name?: string;\n  className?: string;\n  contentClassName?: string;\n  'aria-label'?: string;\n  'aria-invalid'?: boolean;\n};\n\n/** Searchable single select built on Popover + Command. */\nfunction Combobox({\n  options,\n  value: valueProp,\n  defaultValue = '',\n  onValueChange,\n  placeholder = 'Select an option',\n  searchPlaceholder = 'Search…',\n  emptyText = 'No results.',\n  clearable = true,\n  disabled,\n  id,\n  name,\n  className,\n  contentClassName,\n  ...aria\n}: ComboboxProps) {\n  const [open, setOpen] = React.useState(false);\n  const [uncontrolled, setUncontrolled] = React.useState(defaultValue);\n  const value = valueProp ?? uncontrolled;\n  const selected = options.find((option) => option.value === value);\n\n  const select = (next: string) => {\n    const resolved = clearable && next === value ? '' : next;\n    if (valueProp === undefined) setUncontrolled(resolved);\n    onValueChange?.(resolved);\n    setOpen(false);\n  };\n\n  return (\n    <Popover open={open} onOpenChange={setOpen}>\n      <PopoverTrigger asChild>\n        <Button\n          id={id}\n          type=\"button\"\n          variant=\"outline\"\n          role=\"combobox\"\n          aria-expanded={open}\n          disabled={disabled}\n          data-slot=\"combobox-trigger\"\n          className={cn(\n            'w-[220px] justify-between px-3 font-normal aria-invalid:border-destructive',\n            !selected && 'text-muted-foreground',\n            className,\n          )}\n          {...aria}\n        >\n          <span className=\"truncate\">{selected ? selected.label : placeholder}</span>\n          <Icon icon={faChevronDown} size=\"xs\" className=\"opacity-50\" />\n        </Button>\n      </PopoverTrigger>\n      {name && <input type=\"hidden\" name={name} value={value} />}\n      <PopoverContent\n        data-slot=\"combobox-content\"\n        className={cn('w-(--radix-popover-trigger-width) p-0', contentClassName)}\n      >\n        <Command>\n          <CommandInput placeholder={searchPlaceholder} />\n          <CommandList>\n            <CommandEmpty>{emptyText}</CommandEmpty>\n            <CommandGroup>\n              {options.map((option) => (\n                <CommandItem\n                  key={option.value}\n                  value={option.value}\n                  keywords={[option.label, ...(option.keywords ?? [])]}\n                  disabled={option.disabled}\n                  onSelect={select}\n                >\n                  {option.label}\n                  <Icon\n                    icon={faCheck}\n                    size=\"sm\"\n                    className={cn('ml-auto', option.value === value ? 'opacity-100' : 'opacity-0')}\n                  />\n                </CommandItem>\n              ))}\n            </CommandGroup>\n          </CommandList>\n        </Command>\n      </PopoverContent>\n    </Popover>\n  );\n}\n\nexport { Combobox };\nexport type { ComboboxOption, ComboboxProps };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

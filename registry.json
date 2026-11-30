@@ -36,6 +36,34 @@
       ]
     },
     {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Radix accordion (single or multiple) with a Font Awesome chevron and height animation.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": "Alert Dialog",
+      "description": "Radix alert dialog for confirmations; Action and Cancel take Button variants.",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/button", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/alert-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "alert",
       "type": "registry:ui",
       "title": "Alert",
@@ -49,6 +77,20 @@
       "files": [
         {
           "path": "src/components/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "title": "Aspect Ratio",
+      "description": "Radix aspect-ratio box for media.",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/aspect-ratio.tsx",
           "type": "registry:ui"
         }
       ]
@@ -82,15 +124,57 @@
       ]
     },
     {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "Breadcrumb trail with Font Awesome separators, ellipsis and asChild links.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button-group",
+      "type": "registry:ui",
+      "title": "Button Group",
+      "description": "Attaches buttons, inputs and selects into one control, horizontal or vertical.",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/separator", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/button-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "button",
       "type": "registry:ui",
       "title": "Button",
-      "description": "Button with 6 variants, 7 sizes, asChild and a loading state with Spinner.",
+      "description": "Button with 6 variants, 8 sizes, asChild and a loading state with Spinner.",
       "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
       "registryDependencies": ["@vulh/spinner", "@vulh/utils"],
       "files": [
         {
           "path": "src/components/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "react-day-picker v9 calendar themed with tokens; single, multiple and range modes.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "react-day-picker@^9.14.0"],
+      "registryDependencies": ["@vulh/button", "@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/calendar.tsx",
           "type": "registry:ui"
         }
       ]
@@ -110,6 +194,34 @@
       ]
     },
     {
+      "name": "carousel",
+      "type": "registry:ui",
+      "title": "Carousel",
+      "description": "embla carousel with keyboard support and Font Awesome previous/next buttons.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "embla-carousel-react@^8.6.0"],
+      "registryDependencies": ["@vulh/button", "@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/carousel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "recharts 3 wrapper: ChartContainer with per-series config, themed tooltip and legend; uses --chart-1…5.",
+      "dependencies": ["recharts@^3.11.3"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "checkbox",
       "type": "registry:ui",
       "title": "Checkbox",
@@ -124,15 +236,99 @@
       ]
     },
     {
-      "name": "dialog",
+      "name": "collapsible",
       "type": "registry:ui",
-      "title": "Dialog",
-      "description": "Modal dialog with overlay, animated content and a Font Awesome close button.",
+      "title": "Collapsible",
+      "description": "Radix collapsible with height animation.",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "Searchable single select built on Popover and Command.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons"],
+      "registryDependencies": ["@vulh/button", "@vulh/command", "@vulh/icon", "@vulh/popover", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": "Command",
+      "description": "cmdk command menu and Ctrl+K style CommandDialog.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "cmdk@^1.1.1"],
+      "registryDependencies": ["@vulh/dialog", "@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:ui",
+      "title": "Context Menu",
+      "description": "Radix right-click menu with items, checkbox/radio items, labels, shortcuts and sub-menus.",
       "dependencies": ["@fortawesome/free-solid-svg-icons", "radix-ui@^1.8.1"],
       "registryDependencies": ["@vulh/icon", "@vulh/utils"],
       "files": [
         {
+          "path": "src/components/ui/context-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "title": "Date Picker",
+      "description": "DatePicker and DateRangePicker built on Calendar, Popover and date-fns.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "date-fns@^4.4.0", "react-day-picker@^9.14.0"],
+      "registryDependencies": ["@vulh/button", "@vulh/calendar", "@vulh/icon", "@vulh/popover", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/date-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Modal dialog with overlay, sm–full sizes, custom portal container and a Font Awesome close button.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
           "path": "src/components/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": "Drawer",
+      "description": "vaul drawer (bottom sheet by default) with drag handle and four directions.",
+      "dependencies": ["vaul@^1.1.2"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/drawer.tsx",
           "type": "registry:ui"
         }
       ]
@@ -147,6 +343,76 @@
       "files": [
         {
           "path": "src/components/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "type": "registry:ui",
+      "title": "Empty",
+      "description": "Empty-state layout with media, title, description and actions.",
+      "dependencies": ["class-variance-authority@^0.7.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/empty.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Form field layout: label, description, error, fieldset and legend for any control.",
+      "dependencies": ["class-variance-authority@^0.7.1"],
+      "registryDependencies": ["@vulh/label", "@vulh/separator", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-picker",
+      "type": "registry:ui",
+      "title": "File Picker",
+      "description": "File picker with drag-and-drop dropzone, type/size/count validation and a file list with progress.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons"],
+      "registryDependencies": ["@vulh/button", "@vulh/icon", "@vulh/progress", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/file-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "form",
+      "type": "registry:ui",
+      "title": "Form",
+      "description": "react-hook-form bindings: Form, FormField, FormItem, FormLabel, FormControl, FormMessage.",
+      "dependencies": ["radix-ui@^1.8.1", "react-hook-form@^7.92.0"],
+      "registryDependencies": ["@vulh/label", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/form.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": "Hover Card",
+      "description": "Radix hover card for link and user previews.",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/hover-card.tsx",
           "type": "registry:ui"
         }
       ]
@@ -170,6 +436,34 @@
       ]
     },
     {
+      "name": "input-group",
+      "type": "registry:ui",
+      "title": "Input Group",
+      "description": "Input or textarea with inline/block addons, text and buttons.",
+      "dependencies": ["class-variance-authority@^0.7.1"],
+      "registryDependencies": ["@vulh/button", "@vulh/input", "@vulh/textarea", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/input-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-otp",
+      "type": "registry:ui",
+      "title": "Input Otp",
+      "description": "One-time code input with slots and separator (input-otp).",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "input-otp@^1.5.0"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/input-otp.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "input",
       "type": "registry:ui",
       "title": "Input",
@@ -184,6 +478,34 @@
       ]
     },
     {
+      "name": "item",
+      "type": "registry:ui",
+      "title": "Item",
+      "description": "List row with media, title, description and actions; outline and muted variants.",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/separator", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/item.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "title": "Kbd",
+      "description": "Keyboard key and key-group display.",
+      "dependencies": [],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/kbd.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "label",
       "type": "registry:ui",
       "title": "Label",
@@ -193,6 +515,76 @@
       "files": [
         {
           "path": "src/components/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:ui",
+      "title": "Menubar",
+      "description": "Radix menubar with items, checkbox/radio items, shortcuts and sub-menus.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/menubar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "modal",
+      "type": "registry:ui",
+      "title": "Modal",
+      "description": "One-line modal on Dialog with title, description, scrollable body, footer and size props.",
+      "dependencies": [],
+      "registryDependencies": ["@vulh/dialog", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/modal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "native-select",
+      "type": "registry:ui",
+      "title": "Native Select",
+      "description": "Styled native select element with a Font Awesome chevron.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/native-select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "title": "Navigation Menu",
+      "description": "Radix navigation menu with animated viewport for site headers.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/navigation-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Pagination links with previous/next and ellipsis; labels overridable.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons"],
+      "registryDependencies": ["@vulh/button", "@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/pagination.tsx",
           "type": "registry:ui"
         }
       ]
@@ -226,6 +618,48 @@
       ]
     },
     {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio Group",
+      "description": "Radix radio group.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "title": "Resizable",
+      "description": "Resizable panel groups and handles (react-resizable-panels).",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "react-resizable-panels@^3.0.6"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/resizable.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll Area",
+      "description": "Radix scroll area with themed scrollbars.",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "select",
       "type": "registry:ui",
       "title": "Select",
@@ -254,6 +688,44 @@
       ]
     },
     {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Side panel on Radix Dialog sliding from top, right, bottom or left.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/icon", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "title": "Sidebar",
+      "description": "Collapsible app sidebar (offcanvas or icon) with menus, groups, rail and mobile sheet.",
+      "dependencies": ["@fortawesome/free-solid-svg-icons", "class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": [
+        "@vulh/button",
+        "@vulh/icon",
+        "@vulh/input",
+        "@vulh/separator",
+        "@vulh/sheet",
+        "@vulh/skeleton",
+        "@vulh/tooltip",
+        "@vulh/use-mobile",
+        "@vulh/utils"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "skeleton",
       "type": "registry:ui",
       "title": "Skeleton",
@@ -263,6 +735,20 @@
       "files": [
         {
           "path": "src/components/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "Radix slider with single or range values.",
+      "dependencies": ["radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/slider.tsx",
           "type": "registry:ui"
         }
       ]
@@ -352,6 +838,34 @@
       ]
     },
     {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle Group",
+      "description": "Single or multiple choice group of toggles.",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/toggle", "@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "Two-state toggle button with default and outline variants.",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "tooltip",
       "type": "registry:ui",
       "title": "Tooltip",
@@ -362,6 +876,20 @@
         {
           "path": "src/components/ui/tooltip.tsx",
           "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "use-mobile",
+      "type": "registry:hook",
+      "title": "Use Mobile",
+      "description": "useIsMobile() hook: true below the md breakpoint.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/hooks/use-mobile.ts",
+          "type": "registry:hook"
         }
       ]
     }

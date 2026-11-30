@@ -25,6 +25,7 @@ const buttonVariants = cva(
         default: 'h-9 px-4 py-2',
         lg: 'h-10 px-6',
         icon: 'size-9',
+        'icon-xs': 'size-7',
         'icon-sm': 'size-8',
         'icon-lg': 'size-10',
       },
@@ -57,6 +58,7 @@ function Button({
     <Comp
       data-slot="button"
       data-variant={variant ?? 'default'}
+      data-size={size ?? 'default'}
       data-loading={loading || undefined}
       aria-busy={loading || undefined}
       disabled={loading || disabled}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "breadcrumb",
+  "type": "registry:ui",
+  "title": "Breadcrumb",
+  "description": "Breadcrumb trail with Font Awesome separators, ellipsis and asChild links.",
+  "dependencies": [
+    "@fortawesome/free-solid-svg-icons",
+    "radix-ui@^1.8.1"
+  ],
+  "registryDependencies": [
+    "@vulh/icon",
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/breadcrumb.tsx",
+      "content": "import { faChevronRight, faEllipsis } from '@fortawesome/free-solid-svg-icons';\nimport { Slot } from 'radix-ui';\nimport * as React from 'react';\n\nimport { Icon } from '@/components/ui/icon';\nimport { cn } from '@/lib/utils';\n\nfunction Breadcrumb({ 'aria-label': ariaLabel = 'Breadcrumb', ...props }: React.ComponentProps<'nav'>) {\n  return <nav aria-label={ariaLabel} data-slot=\"breadcrumb\" {...props} />;\n}\n\nfunction BreadcrumbList({ className, ...props }: React.ComponentProps<'ol'>) {\n  return (\n    <ol\n      data-slot=\"breadcrumb-list\"\n      className={cn(\n        'flex flex-wrap items-center gap-1.5 text-sm break-words text-muted-foreground sm:gap-2.5',\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction BreadcrumbItem({ className, ...props }: React.ComponentProps<'li'>) {\n  return <li data-slot=\"breadcrumb-item\" className={cn('inline-flex items-center gap-1.5', className)} {...props} />;\n}\n\nfunction BreadcrumbLink({\n  asChild,\n  className,\n  ...props\n}: React.ComponentProps<'a'> & {\n  /** Render a router link (e.g. `<Link>`) with breadcrumb styles. */\n  asChild?: boolean;\n}) {\n  const Comp = asChild ? Slot.Root : 'a';\n  return (\n    <Comp\n      data-slot=\"breadcrumb-link\"\n      className={cn(\n        'rounded-xs transition-colors outline-none hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50',\n        className,\n      )}\n      {...props}\n    />\n  );\n}\n\nfunction BreadcrumbPage({ className, ...props }: React.ComponentProps<'span'>) {\n  return (\n    <span\n      data-slot=\"breadcrumb-page\"\n      role=\"link\"\n      aria-disabled=\"true\"\n      aria-current=\"page\"\n      className={cn('font-normal text-foreground', className)}\n      {...props}\n    />\n  );\n}\n\nfunction BreadcrumbSeparator({ children, className, ...props }: React.ComponentProps<'li'>) {\n  return (\n    <li\n      data-slot=\"breadcrumb-separator\"\n      role=\"presentation\"\n      aria-hidden=\"true\"\n      className={cn('[&>svg]:size-3', className)}\n      {...props}\n    >\n      {children ?? <Icon icon={faChevronRight} />}\n    </li>\n  );\n}\n\nfunction BreadcrumbEllipsis({\n  className,\n  label = 'More',\n  ...props\n}: React.ComponentProps<'span'> & {\n  /** Screen-reader text (translate it in your app). */\n  label?: string;\n}) {\n  return (\n    <span\n      data-slot=\"breadcrumb-ellipsis\"\n      className={cn('flex size-9 items-center justify-center', className)}\n      {...props}\n    >\n      <Icon icon={faEllipsis} />\n      <span className=\"sr-only\">{label}</span>\n    </span>\n  );\n}\n\nexport {\n  Breadcrumb,\n  BreadcrumbEllipsis,\n  BreadcrumbItem,\n  BreadcrumbLink,\n  BreadcrumbList,\n  BreadcrumbPage,\n  BreadcrumbSeparator,\n};\n",
+      "type": "registry:ui"
+    }
+  ]
+}
