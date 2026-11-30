@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "use-mobile",
+  "type": "registry:hook",
+  "title": "Use Mobile",
+  "description": "useIsMobile() hook: true below the md breakpoint.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/hooks/use-mobile.ts",
+      "content": "import * as React from 'react';\n\nconst MOBILE_BREAKPOINT = 768;\n\n/** True below the `md` breakpoint (768px). Updates on resize. */\nfunction useIsMobile(breakpoint: number = MOBILE_BREAKPOINT) {\n  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(undefined);\n\n  React.useEffect(() => {\n    const mql = window.matchMedia(`(max-width: ${breakpoint - 1}px)`);\n    const onChange = () => setIsMobile(window.innerWidth < breakpoint);\n    mql.addEventListener('change', onChange);\n    onChange();\n    return () => mql.removeEventListener('change', onChange);\n  }, [breakpoint]);\n\n  return !!isMobile;\n}\n\nexport { useIsMobile };\n",
+      "type": "registry:hook"
+    }
+  ]
+}

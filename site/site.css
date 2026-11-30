@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import '../styles/theme.css';
+
+/* The docs render the components straight from source. */
+@source '../src';
+@source '.';
+
+html {
+  scroll-padding-top: 4.5rem;
+}

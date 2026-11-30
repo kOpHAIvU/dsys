@@ -1,4 +1,4 @@
-# Netlify: playground (docs) at /, shadcn registry at /r/<name>.json
+# Netlify: docs site at /, shadcn registry at /r/<name>.json
 [build]
   command = "npm run build:site"
   publish = "dist-site"
@@ -12,3 +12,9 @@
     Access-Control-Allow-Origin = "*"
     Content-Type = "application/json; charset=utf-8"
     Cache-Control = "public, max-age=300"
+
+# Client-side routes (/components/button…). Not forced, so real files such as /r/*.json still win.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

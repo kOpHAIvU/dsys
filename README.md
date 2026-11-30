@@ -11,16 +11,19 @@ It ships two ways (same idea as shadcn's own registry):
 
 ## Components
 
-|          |                   |           |              |
-| -------- | ----------------- | --------- | ------------ |
-| Alert    | Avatar            | Badge     | Button       |
-| Card     | Checkbox          | Dialog    | DropdownMenu |
-| Icon     | Input             | Label     | Popover      |
-| Progress | Select            | Separator | Skeleton     |
-| Spinner  | Switch            | Table     | Tabs         |
-| Textarea | Toaster (`toast`) | Tooltip   | `cn()`       |
+59 components, plus `cn()` and `useIsMobile()`:
 
-Run `npm run dev` to see all of them in the playground (light / dark).
+- **Actions**: Button, Button Group, Toggle, Toggle Group
+- **Forms**: Checkbox, Combobox, Command, Field, File Picker, Form, Input, Input Group, Input Otp, Label, Native Select, Radio Group, Select, Slider, Switch, Textarea
+- **Overlays**: Alert Dialog, Context Menu, Dialog, Drawer, Dropdown Menu, Hover Card, Modal, Popover, Sheet, Tooltip
+- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination, Sidebar, Tabs
+- **Layout**: Accordion, Aspect Ratio, Card, Collapsible, Resizable, Scroll Area, Separator
+- **Data display**: Avatar, Badge, Carousel, Chart, Icon, Item, Kbd, Table
+- **Feedback**: Alert, Empty, Progress, Skeleton, Spinner, Toaster
+- **Dates**: Calendar, Date Picker
+
+Run `npm run dev` for the docs site: a page per component with a live playground, props tables, examples and
+accessibility notes, plus tokens, icons and a kitchen-sink page.
 
 ---
 
@@ -120,13 +123,14 @@ Semantic colors available as Tailwind utilities: `background`, `foreground`, `ca
 
 ```bash
 npm install
-npm run dev              # playground at http://localhost:5173
+npm run dev              # docs site at http://localhost:5173
 npm test                 # vitest + Testing Library
 npm run lint             # ESLint 9 + Prettier
 npm run typecheck
 npm run build            # dist/: index.js, index.cjs, index.d.ts, theme.css, tokens.css, styles.css
 npm run registry:build   # registry.json + public/r/*.json
-npm run check            # typecheck + lint + test + build (runs before publish)
+npm run docs:check       # docs data + examples exist for every component
+npm run check            # typecheck + lint + docs:check + test + build (runs before publish)
 ```
 
 Project layout:
@@ -136,8 +140,8 @@ src/components/ui/   one file per component (shadcn style, data-slot attributes)
 src/lib/utils.ts     cn()
 src/index.ts         public barrel
 styles/              tokens.css, theme.css (Tailwind v4), standalone.css (→ dist/styles.css)
-playground/          Vite app showing every component
-scripts/             build-css, generate-registry
+site/                docs site (Vite): pages, examples/<name>.tsx, data/components.ts
+scripts/             build-css, generate-registry, generate-props, check-docs
 public/r/            built shadcn registry (commit it so it can be hosted)
 ```
 

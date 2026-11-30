@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "modal",
+  "type": "registry:ui",
+  "title": "Modal",
+  "description": "One-line modal on Dialog with title, description, scrollable body, footer and size props.",
+  "dependencies": [],
+  "registryDependencies": [
+    "@vulh/dialog",
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/modal.tsx",
+      "content": "import * as React from 'react';\n\nimport {\n  Dialog,\n  DialogContent,\n  type DialogContentProps,\n  DialogDescription,\n  DialogFooter,\n  DialogHeader,\n  DialogTitle,\n  DialogTrigger,\n} from '@/components/ui/dialog';\nimport { cn } from '@/lib/utils';\n\ntype ModalProps = Omit<React.ComponentProps<typeof Dialog>, 'children'> &\n  Pick<DialogContentProps, 'size' | 'showCloseButton' | 'closeLabel' | 'container'> & {\n    /** Element that opens the modal (rendered with `asChild`, so pass a single element such as a `<Button>`). */\n    trigger?: React.ReactNode;\n    /** Heading of the modal; also its accessible name. */\n    title: React.ReactNode;\n    /** Supporting text under the title; also its accessible description. */\n    description?: React.ReactNode;\n    /** Actions row (usually buttons), right-aligned on wide screens. */\n    footer?: React.ReactNode;\n    /** Visually hide the title and description while keeping them for screen readers. */\n    hideHeader?: boolean;\n    /** Class for the dialog content box. */\n    className?: string;\n    /** Class for the scrollable body. */\n    bodyClassName?: string;\n    /** Extra props for the underlying `DialogContent` (e.g. `onInteractOutside`). */\n    contentProps?: Omit<DialogContentProps, 'size' | 'showCloseButton' | 'closeLabel' | 'container' | 'children'>;\n    children?: React.ReactNode;\n  };\n\n/**\n * One-line modal: a `Dialog` with title, description, scrollable body and footer wired up.\n * Reach for the composable `Dialog` parts when you need a custom layout.\n */\nfunction Modal({\n  trigger,\n  title,\n  description,\n  footer,\n  hideHeader = false,\n  size,\n  showCloseButton,\n  closeLabel,\n  container,\n  className,\n  bodyClassName,\n  contentProps,\n  children,\n  ...rootProps\n}: ModalProps) {\n  return (\n    <Dialog {...rootProps}>\n      {trigger && <DialogTrigger asChild>{trigger}</DialogTrigger>}\n      <DialogContent\n        data-slot=\"modal\"\n        size={size}\n        showCloseButton={showCloseButton}\n        closeLabel={closeLabel}\n        container={container}\n        className={cn('max-h-[85vh] grid-rows-[auto_minmax(0,1fr)_auto]', className)}\n        {...(description ? {} : { 'aria-describedby': undefined })}\n        {...contentProps}\n      >\n        <DialogHeader data-slot=\"modal-header\" className={cn(hideHeader && 'sr-only')}>\n          <DialogTitle>{title}</DialogTitle>\n          {description && <DialogDescription>{description}</DialogDescription>}\n        </DialogHeader>\n        <div data-slot=\"modal-body\" className={cn('-mx-6 min-h-0 overflow-y-auto px-6 text-sm', bodyClassName)}>\n          {children}\n        </div>\n        {footer && <DialogFooter data-slot=\"modal-footer\">{footer}</DialogFooter>}\n      </DialogContent>\n    </Dialog>\n  );\n}\n\nexport { Modal };\nexport type { ModalProps };\n",
+      "type": "registry:ui"
+    }
+  ]
+}
