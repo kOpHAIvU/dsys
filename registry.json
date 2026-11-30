@@ -880,6 +880,20 @@
       ]
     },
     {
+      "name": "typography",
+      "type": "registry:ui",
+      "title": "Typography",
+      "description": "Heading (h1–h6 with independent size scale) and Text (body copy with tone, size and weight variants).",
+      "dependencies": ["class-variance-authority@^0.7.1", "radix-ui@^1.8.1"],
+      "registryDependencies": ["@vulh/utils"],
+      "files": [
+        {
+          "path": "src/components/ui/typography.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "use-mobile",
       "type": "registry:hook",
       "title": "Use Mobile",

@@ -3739,5 +3739,84 @@
         "props": []
       }
     ]
+  },
+  "typography": {
+    "exports": [
+      "Heading",
+      "headingVariants",
+      "Text",
+      "textVariants"
+    ],
+    "parts": [
+      {
+        "name": "Heading",
+        "description": "Section heading. `level` sets the semantic element, `size` the visual scale (independent of each other).",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "level",
+            "type": "1 | 2 | 3 | 4 | 5 | 6",
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "default": "2",
+            "required": false,
+            "description": "Document outline level: renders `<h1>`–`<h6>`. Also picks the default `size`."
+          },
+          {
+            "name": "size",
+            "type": "\"xs\" | \"sm\" | \"lg\" | \"md\" | \"xl\" | \"2xl\" | null",
+            "default": "sm",
+            "required": false,
+            "description": ""
+          }
+        ]
+      },
+      {
+        "name": "Text",
+        "description": "Body text. Renders `<p>`; use `asChild` for inline or other elements.",
+        "props": [
+          {
+            "name": "asChild",
+            "type": "boolean",
+            "default": "false",
+            "required": false,
+            "description": "Render the child element (e.g. `<span>`, `<label>`, a router `<Link>`) with text styles."
+          },
+          {
+            "name": "size",
+            "type": "\"base\" | \"xs\" | \"sm\" | \"lg\" | null",
+            "default": "sm",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\" | \"info\" | \"success\" | \"warning\" | \"muted\" | \"primary\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
+          },
+          {
+            "name": "weight",
+            "type": "\"medium\" | \"normal\" | \"semibold\" | null",
+            "default": "normal",
+            "required": false,
+            "description": ""
+          }
+        ]
+      }
+    ]
   }
 }

@@ -70,6 +70,7 @@ const DESCRIPTIONS = {
   toggle: 'Two-state toggle button with default and outline variants.',
   'toggle-group': 'Single or multiple choice group of toggles.',
   tooltip: 'Self-contained Radix tooltip with arrow.',
+  typography: 'Heading (h1–h6 with independent size scale) and Text (body copy with tone, size and weight variants).',
   'use-mobile': 'useIsMobile() hook: true below the md breakpoint.',
 };
 

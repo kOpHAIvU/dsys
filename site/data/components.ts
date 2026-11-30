@@ -391,6 +391,13 @@ export const COMPONENTS: Record<string, ComponentDoc> = {
     ],
   },
   textarea: { category: 'Forms', a11y: ['Pair with a `Label htmlFor`; set `aria-invalid` to show the error style.'] },
+  typography: {
+    category: 'Data display',
+    a11y: [
+      '`Heading level` sets the real `<h1>`–`<h6>`; `size` only changes the look. Keep levels in order for screen-reader navigation.',
+      'Color variants of `Text` are not the only signal: keep the meaning in the words.',
+    ],
+  },
   toaster: {
     category: 'Feedback',
     upstream: { label: 'Sonner', href: 'https://sonner.emilkowal.ski' },

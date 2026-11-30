@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "typography",
+  "type": "registry:ui",
+  "title": "Typography",
+  "description": "Heading (h1–h6 with independent size scale) and Text (body copy with tone, size and weight variants).",
+  "dependencies": [
+    "class-variance-authority@^0.7.1",
+    "radix-ui@^1.8.1"
+  ],
+  "registryDependencies": [
+    "@vulh/utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/typography.tsx",
+      "content": "import { cva, type VariantProps } from 'class-variance-authority';\nimport { Slot } from 'radix-ui';\nimport * as React from 'react';\n\nimport { cn } from '@/lib/utils';\n\nconst headingVariants = cva('font-semibold tracking-tight text-foreground', {\n  variants: {\n    size: {\n      xs: 'text-sm',\n      sm: 'text-base',\n      md: 'text-lg',\n      lg: 'text-xl',\n      xl: 'text-2xl',\n      '2xl': 'text-3xl font-bold',\n    },\n  },\n  defaultVariants: { size: 'lg' },\n});\n\nconst HEADING_DEFAULT_SIZE = { 1: '2xl', 2: 'xl', 3: 'lg', 4: 'md', 5: 'sm', 6: 'xs' } as const;\n\ntype HeadingProps = React.ComponentProps<'h2'> &\n  VariantProps<typeof headingVariants> & {\n    /** Document outline level: renders `<h1>`–`<h6>`. Also picks the default `size`. */\n    level?: 1 | 2 | 3 | 4 | 5 | 6;\n    asChild?: boolean;\n  };\n\n/** Section heading. `level` sets the semantic element, `size` the visual scale (independent of each other). */\nfunction Heading({ className, level = 2, size, asChild = false, ...props }: HeadingProps) {\n  const Comp = asChild ? Slot.Root : (`h${level}` as const);\n  return (\n    <Comp\n      data-slot=\"heading\"\n      className={cn(headingVariants({ size: size ?? HEADING_DEFAULT_SIZE[level] }), className)}\n      {...props}\n    />\n  );\n}\n\nconst textVariants = cva('', {\n  variants: {\n    variant: {\n      default: 'text-foreground',\n      muted: 'text-muted-foreground',\n      primary: 'text-primary',\n      destructive: 'text-destructive',\n      success: 'text-success',\n      warning: 'text-warning',\n      info: 'text-info',\n    },\n    size: {\n      xs: 'text-xs',\n      sm: 'text-sm',\n      base: 'text-base',\n      lg: 'text-lg',\n    },\n    weight: {\n      normal: 'font-normal',\n      medium: 'font-medium',\n      semibold: 'font-semibold',\n    },\n  },\n  defaultVariants: { variant: 'default', size: 'sm', weight: 'normal' },\n});\n\ntype TextProps = React.ComponentProps<'p'> &\n  VariantProps<typeof textVariants> & {\n    /** Render the child element (e.g. `<span>`, `<label>`, a router `<Link>`) with text styles. */\n    asChild?: boolean;\n  };\n\n/** Body text. Renders `<p>`; use `asChild` for inline or other elements. */\nfunction Text({ className, variant, size, weight, asChild = false, ...props }: TextProps) {\n  const Comp = asChild ? Slot.Root : 'p';\n  return <Comp data-slot=\"text\" className={cn(textVariants({ variant, size, weight }), className)} {...props} />;\n}\n\nexport { Heading, headingVariants, Text, textVariants };\nexport type { HeadingProps, TextProps };\n",
+      "type": "registry:ui"
+    }
+  ]
+}

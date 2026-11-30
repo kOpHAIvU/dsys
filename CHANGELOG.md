@@ -21,6 +21,7 @@
 - Tokens: `--chart-1` to `--chart-5` and `--sidebar-*` colors (light and dark) and a `caret-blink` animation.
 - New runtime dependencies: `vaul`, `cmdk`, `input-otp`, `react-hook-form`, `react-day-picker`, `date-fns`,
   `react-resizable-panels`, `embla-carousel-react`, `recharts`.
+- Add `Heading` (semantic `level` 1–6, independent `size`) and `Text` (`variant`, `size`, `weight`, `asChild`).
 
 ## 0.1.0
 
