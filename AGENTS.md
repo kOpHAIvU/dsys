@@ -42,12 +42,21 @@ npm run check           # all of the above, required before publish
 
 ## Release
 
-Bump with `npm version <patch|minor|major>`, add a `CHANGELOG.md` entry, `npm publish --access public`.
-Breaking changes (renamed props/variants, removed exports) need a major bump.
+Every PR that changes the package ships its own version: bump `package.json` with
+`npm version <patch|minor|major> --no-git-tag-version` and add a `## <version> - <YYYY-MM-DD>` section at the top of
+`CHANGELOG.md` describing the change. There is no "Unreleased" section; `npm run changelog:check` (part of
+`npm run check`) fails if the current version has no section.
+
+- **patch**: fixes and style tweaks that keep the API.
+- **minor**: new components, variants or props (while on 0.x, also anything breaking).
+- **major**: renamed/removed exports, props or variants; token renames (from 1.0 on).
+
+Tag `v<version>` on `main` after merge and publish with `npm publish --access public` (see the release skill).
 
 ## Skills
 
-| Skill                                                  | Use when                      |
-| ------------------------------------------------------ | ----------------------------- |
-| [add-component](.claude/skills/add-component/SKILL.md) | Adding or porting a component |
-| [release](.claude/skills/release/SKILL.md)             | Versioning and publishing     |
+| Skill                                                  | Use when                                                                                                      |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| [add-component](.claude/skills/add-component/SKILL.md) | Adding or porting a component                                                                                 |
+| [release](.claude/skills/release/SKILL.md)             | Versioning and publishing                                                                                     |
+| [unslop](.claude/skills/unslop/SKILL.md)               | Auditing/polishing UI that looks AI-generated (docs site, examples); vendored from heydamir/unslop, CC BY 4.0 |

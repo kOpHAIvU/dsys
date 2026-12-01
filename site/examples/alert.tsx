@@ -8,7 +8,7 @@ export function Variants() {
   return (
     <div className="grid w-full max-w-lg gap-3">
       <Alert>
-        <AlertTitle>Heads up!</AlertTitle>
+        <AlertTitle>Heads up</AlertTitle>
         <AlertDescription>You can add components with the shadcn CLI.</AlertDescription>
       </Alert>
       <Alert variant="info">
