@@ -50,7 +50,7 @@ export function TableOfContents() {
 
   return (
     <nav aria-label="On this page" className="flex flex-col gap-1 text-sm">
-      <p className="pb-1 text-xs font-semibold tracking-wide text-muted-foreground uppercase">On this page</p>
+      <p className="pb-1 text-xs font-medium text-muted-foreground">On this page</p>
       {headings.map((heading) => (
         <a
           key={heading.id}

@@ -10,9 +10,7 @@ export function SidebarNav({ onNavigate, className }: { onNavigate?: () => void;
     <nav aria-label="Documentation" className={cn('flex flex-col gap-6 text-sm', className)}>
       {NAV.map((group) => (
         <div key={group.title} className="flex flex-col gap-1">
-          <h2 className="px-2 pb-1 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
-            {group.title}
-          </h2>
+          <h2 className="px-2 pb-1 text-xs font-medium text-muted-foreground">{group.title}</h2>
           {group.items.map((item) => {
             const active = path === item.href;
             return (

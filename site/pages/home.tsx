@@ -31,7 +31,7 @@ export function HomePage() {
     <div className="space-y-12">
       <section className="space-y-5 pt-4">
         <Badge variant="secondary">{COMPONENT_LIST.length} components</Badge>
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">@vulh/dsys</h1>
+        <h1 className="text-4xl font-medium tracking-tight sm:text-5xl">@vulh/dsys</h1>
         <p className="max-w-2xl text-lg text-muted-foreground">
           React components in the shadcn/ui style, built on Radix UI, styled with Tailwind CSS v4 and Font Awesome
           icons. Use them from npm or copy them into your app.
@@ -71,7 +71,7 @@ export function HomePage() {
             if (!items.length) return null;
             return (
               <div key={category} className="space-y-3">
-                <h3 className="text-sm font-semibold tracking-wide text-muted-foreground uppercase">
+                <h3 className="text-sm font-medium text-muted-foreground">
                   {category} <span className="font-normal">({items.length})</span>
                 </h3>
                 <div className="grid gap-3 sm:grid-cols-2">

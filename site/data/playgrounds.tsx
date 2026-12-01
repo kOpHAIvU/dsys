@@ -90,7 +90,7 @@ const badgeControls = c({
 
 const alertControls = c({
   variant: { type: 'select', options: ['default', 'info', 'success', 'warning', 'destructive'], default: 'default' },
-  title: { type: 'text', default: 'Heads up!' },
+  title: { type: 'text', default: 'Heads up' },
   description: { type: 'text', default: 'You can add components to your app using the CLI.' },
 });
 

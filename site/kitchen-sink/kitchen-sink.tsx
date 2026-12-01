@@ -146,7 +146,7 @@ export function KitchenSink() {
   return (
     <div className="space-y-10">
       <header>
-        <h1 className="text-3xl font-bold tracking-tight">Kitchen sink</h1>
+        <h1 className="text-3xl font-medium tracking-tight">Kitchen sink</h1>
         <p className="mt-2 text-muted-foreground">Every component on one page. Toggle the theme to check dark mode.</p>
       </header>
 

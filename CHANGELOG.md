@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Accordion, Button, InputOTP, NavigationMenu, Progress, Sidebar (rail) and Switch transition only the properties
+  that change instead of `transition-all`, so layout properties no longer animate.
+- Docs site: sentence-case section labels, medium-weight page titles, no exclamation mark in the Alert example.
 - Docs site (`site/`, replaces the playground): a page per component with install tabs, usage, live playground
   with controls and generated code, examples with copyable source, generated props tables and accessibility notes;
   plus Getting started, Tokens, Icons, Kitchen sink and Changelog pages, Ctrl+K search and light/dark/system theme.

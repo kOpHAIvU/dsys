@@ -58,7 +58,7 @@ export function Playground({ def }: { def: PlaygroundDef }) {
       <div className="grid md:grid-cols-[1fr_240px]">
         <div className="flex min-h-56 items-center justify-center p-8">{def.render(values)}</div>
         <div className="flex flex-col gap-4 border-t bg-muted/30 p-4 md:border-t-0 md:border-l">
-          <p className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">Controls</p>
+          <p className="text-xs font-medium text-muted-foreground">Controls</p>
           {Object.entries(def.controls).map(([name, control]) => {
             const controlId = `${id}-${name}`;
             const value = values[name];
