@@ -6,13 +6,14 @@ description: Version and publish @vulh/dsys to npm and rebuild the shadcn regist
 # Release
 
 1. Make sure the working tree is clean and `npm run check` passes.
-2. Pick the bump from `CHANGELOG.md` → "Unreleased":
+2. Each merged PR already bumped `package.json` and added a dated `## <version> - <YYYY-MM-DD>` section to
+   `CHANGELOG.md` (see AGENTS.md → Release). If the current version has no section, add one now:
    - **patch**: fixes and style tweaks that keep the API.
    - **minor**: new components, variants or props.
    - **major**: renamed/removed exports, props or variants; token renames.
-3. Move the "Unreleased" notes under a new `## <version> - <YYYY-MM-DD>` heading.
-4. `npm run registry:build` and commit `registry.json` + `public/r/` with the changelog.
-5. `npm version <patch|minor|major>` (creates the commit + git tag).
+3. `npm run registry:build` and commit `registry.json` + `public/r/` if they changed.
+4. On `main`, tag the release: `git tag v<version>` (the version is already in `package.json`).
+5. If several versions were merged since the last publish, publishing the latest one is enough.
 6. Ask the user before publishing (it is public and irreversible for that version), then
    `npm publish --access public` (`prepublishOnly` re-runs the checks). Requires `npm login` with access to `@vulh`.
-7. `git push --follow-tags`, then redeploy the static host serving `public/r` if the registry changed.
+7. `git push origin v<version>`, then redeploy the static host serving `public/r` if the registry changed.

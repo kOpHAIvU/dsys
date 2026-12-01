@@ -1,6 +1,6 @@
 {
   "name": "@vulh/dsys",
-  "version": "0.1.0",
+  "version": "0.3.2",
   "description": "vulh design system: shadcn/ui components on Radix + Tailwind CSS v4 + Font Awesome icons.",
   "keywords": [
     "design-system",
@@ -55,7 +55,8 @@
     "test:watch": "vitest",
     "docs:props": "node scripts/generate-props.mjs",
     "docs:check": "node scripts/check-docs.mjs",
-    "check": "npm run typecheck && npm run lint && npm run docs:check && npm run test && npm run build",
+    "changelog:check": "node scripts/check-changelog.mjs",
+    "check": "npm run typecheck && npm run lint && npm run docs:check && npm run changelog:check && npm run test && npm run build",
     "prepublishOnly": "npm run check",
     "registry:generate": "node scripts/generate-registry.mjs && prettier --write registry.json --log-level warn",
     "build:site": "npm run registry:build && npm run docs:props && vite build --config site/vite.config.ts"
