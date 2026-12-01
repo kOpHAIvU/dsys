@@ -47,7 +47,8 @@ Breaking changes (renamed props/variants, removed exports) need a major bump.
 
 ## Skills
 
-| Skill                                                  | Use when                      |
-| ------------------------------------------------------ | ----------------------------- |
-| [add-component](.claude/skills/add-component/SKILL.md) | Adding or porting a component |
-| [release](.claude/skills/release/SKILL.md)             | Versioning and publishing     |
+| Skill                                                  | Use when                                                                                                      |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| [add-component](.claude/skills/add-component/SKILL.md) | Adding or porting a component                                                                                 |
+| [release](.claude/skills/release/SKILL.md)             | Versioning and publishing                                                                                     |
+| [unslop](.claude/skills/unslop/SKILL.md)               | Auditing/polishing UI that looks AI-generated (docs site, examples); vendored from heydamir/unslop, CC BY 4.0 |

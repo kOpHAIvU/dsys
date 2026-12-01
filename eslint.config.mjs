@@ -8,7 +8,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  { ignores: ['dist/**', 'dist-site/**', 'public/r/**', 'node_modules/**'] },
+  { ignores: ['dist/**', '.claude/skills/unslop/**', 'dist-site/**', 'public/r/**', 'node_modules/**'] },
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
   react.configs.flat.recommended,
