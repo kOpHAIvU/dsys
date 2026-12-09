@@ -67,7 +67,15 @@ import {
 
 import { attrs, type Control, type PlaygroundDef, type Values } from '../components/playground';
 
-const BUTTON_VARIANTS = ['default', 'secondary', 'outline', 'ghost', 'destructive', 'link'] as const;
+const BUTTON_VARIANTS = [
+  'default',
+  'secondary',
+  'outline',
+  'ghost',
+  'destructive',
+  'destructive-outline',
+  'link',
+] as const;
 const SIDES = ['top', 'right', 'bottom', 'left'] as const;
 
 const c = <T extends Record<string, Control>>(controls: T) => controls;

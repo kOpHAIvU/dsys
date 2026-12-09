@@ -62,7 +62,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "default",
             "required": false,
             "description": ""
@@ -82,7 +82,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "outline",
             "required": false,
             "description": ""
@@ -381,7 +381,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "default",
             "required": false,
             "description": ""
@@ -402,7 +402,7 @@
         "props": [
           {
             "name": "buttonVariant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "ghost",
             "required": false,
             "description": ""
@@ -557,7 +557,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "outline",
             "required": false,
             "description": ""
@@ -598,7 +598,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "outline",
             "required": false,
             "description": ""
@@ -2128,7 +2128,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "ghost",
             "required": false,
             "description": ""
@@ -3459,7 +3459,7 @@
           },
           {
             "name": "variant",
-            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | null",
+            "type": "\"link\" | \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"destructive-outline\" | null",
             "default": "default",
             "required": false,
             "description": ""

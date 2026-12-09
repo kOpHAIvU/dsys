@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 - 2026-12-09
+
+- Button: `destructive-outline` variant, an outlined button with destructive text for secondary destructive actions
+  (e.g. "Empty trash" or "Move to Trash" next to a primary action), so apps no longer colour `outline` buttons
+  through `className`. Works in `AlertDialogAction` too.
+
 ## 0.4.0 - 2026-12-09
 
 - Modal: redesigned. Rounded-xl panel with a soft ring, larger title, quiet 32px ghost close button, a footer on a
