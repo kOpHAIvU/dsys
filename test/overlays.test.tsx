@@ -70,6 +70,32 @@ describe('Dialog sizes', () => {
 });
 
 describe('Modal', () => {
+  it('shows a status icon left of the title for status variants, overridable or hideable', () => {
+    const { rerender } = render(
+      <Modal open title="Delete project" variant="destructive">
+        Body
+      </Modal>,
+    );
+    const dialog = screen.getByRole('dialog', { name: 'Delete project' });
+    expect(dialog).toHaveAttribute('data-variant', 'destructive');
+    const icon = dialog.querySelector('[data-slot=modal-icon] [data-slot=icon]');
+    expect(icon).toHaveAttribute('aria-hidden', 'true');
+
+    rerender(
+      <Modal open title="Delete project" variant="destructive" icon={null}>
+        Body
+      </Modal>,
+    );
+    expect(screen.getByRole('dialog').querySelector('[data-slot=modal-icon]')).toBeNull();
+
+    rerender(
+      <Modal open title="Plain">
+        Body
+      </Modal>,
+    );
+    expect(screen.getByRole('dialog').querySelector('[data-slot=modal-icon]')).toBeNull();
+  });
+
   it('opens from the trigger with title, description, body and footer', async () => {
     const user = userEvent.setup();
     render(

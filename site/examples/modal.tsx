@@ -20,6 +20,43 @@ export function Basic() {
   );
 }
 
+/** Status variants
+ * `variant` puts a colored status icon left of the title; pass `icon` to pick your own, or `null` to hide it. */
+export function Variants() {
+  return (
+    <div className="flex flex-wrap gap-2">
+      <Modal
+        variant="info"
+        trigger={<Button variant="outline">Info</Button>}
+        title="New version available"
+        description="Reload to get the latest features."
+        footer={<Button>Reload</Button>}
+      />
+      <Modal
+        variant="success"
+        trigger={<Button variant="outline">Success</Button>}
+        title="Payment received"
+        description="A receipt is on its way to your inbox."
+        footer={<Button>Done</Button>}
+      />
+      <Modal
+        variant="warning"
+        trigger={<Button variant="outline">Warning</Button>}
+        title="Unsaved changes"
+        description="Leaving now discards your edits."
+        footer={<Button>Keep editing</Button>}
+      />
+      <Modal
+        variant="destructive"
+        trigger={<Button variant="outline">Destructive</Button>}
+        title="Delete project"
+        description="This removes the project and its files for everyone."
+        footer={<Button variant="destructive">Delete</Button>}
+      />
+    </div>
+  );
+}
+
 /** Long content
  * The body scrolls; header and footer stay put. Pick a `size`. */
 export function LongContent() {
