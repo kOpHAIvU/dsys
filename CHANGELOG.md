@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.0 - 2026-12-09
+
+- Modal: redesigned. Rounded-xl panel with a soft ring, larger title, quiet 32px ghost close button, a footer on a
+  muted strip, and no empty gap when there is no body. New `variant` (default, info, success, warning, destructive)
+  and `icon` props: the icon sits in a tinted 40px tile left of the title and description (stacked and centered on
+  narrow screens); `icon={null}` hides it. Dialog itself is unchanged.
+- Toaster: toasts slide in again (sonner's enter transition never ran under React 19) and fade out fully when they
+  close (sonner unmounted them halfway through its 400ms exit). A hovered toast lifts (deeper shadow, stronger
+  border) and stays put; when the pointer leaves it gets its full `duration` again instead of the time that was left.
+  The description uses the `popover-foreground` token (80%) instead of sonner's fixed gray, which turned light gray
+  on a light toast when the OS and app themes differed.
+- DropdownMenu, ContextMenu and Menubar items, and the Dialog (so also Modal) and Sheet close buttons, show a pointer
+  cursor on hover.
+
 ## 0.3.2 - 2026-12-01
 
 - Accordion, Button, InputOTP, NavigationMenu, Progress, Sidebar (rail) and Switch transition only the properties

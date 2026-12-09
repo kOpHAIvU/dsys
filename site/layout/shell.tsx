@@ -79,6 +79,7 @@ function MobileNav() {
 
 export function Shell({ children, wide = false }: { children: React.ReactNode; wide?: boolean }) {
   const { path } = useRouter();
+  const { dark } = useTheme();
 
   return (
     <div className="min-h-svh">
@@ -126,7 +127,7 @@ export function Shell({ children, wide = false }: { children: React.ReactNode; w
           </aside>
         )}
       </div>
-      <Toaster />
+      <Toaster theme={dark ? 'dark' : 'light'} />
     </div>
   );
 }

@@ -1,5 +1,6 @@
-import { faPlus } from '@fortawesome/free-solid-svg-icons';
-import { useState } from 'react';
+import { faPlus, faXmark } from '@fortawesome/free-solid-svg-icons';
+import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 
 import {
   Accordion,
@@ -14,6 +15,7 @@ import {
   AvatarImage,
   Badge,
   Button,
+  cn,
   ButtonGroup,
   Calendar,
   Checkbox,
@@ -108,12 +110,85 @@ const inputControls = c({
 });
 
 const modalControls = c({
+  variant: { type: 'select', options: ['default', 'info', 'success', 'warning', 'destructive'], default: 'default' },
   size: { type: 'select', options: ['sm', 'md', 'lg', 'xl', 'full'], default: 'md' },
   title: { type: 'text', default: 'Rename document' },
   description: { type: 'text', default: 'The new name is visible to everyone with access.' },
   showCloseButton: { type: 'boolean', default: true },
   hideHeader: { type: 'boolean', default: false },
 });
+
+const CORNER_ALERT_MS = 5000;
+const CORNER_ALERT_EXIT_MS = 200;
+
+/**
+ * Button that pops the alert up in the bottom-right corner, like a toast: it hides itself after 5s, stays put
+ * while hovered, gets the full 5s again when the pointer leaves, and fades out before it unmounts.
+ */
+function CornerAlert({ variant, title, description }: { variant: string; title: string; description: string }) {
+  const [shown, setShown] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const [leaving, setLeaving] = useState(false);
+
+  useEffect(() => {
+    if (!leaving) return;
+    const timer = setTimeout(() => {
+      setShown(0);
+      setLeaving(false);
+      setHovered(false);
+    }, CORNER_ALERT_EXIT_MS);
+    return () => clearTimeout(timer);
+  }, [leaving]);
+
+  // A fresh timer every time it is shown or the pointer leaves, none while hovered.
+  useEffect(() => {
+    if (!shown || hovered || leaving) return;
+    const timer = setTimeout(() => setLeaving(true), CORNER_ALERT_MS);
+    return () => clearTimeout(timer);
+  }, [shown, hovered, leaving]);
+
+  return (
+    <>
+      <Button
+        variant="outline"
+        onClick={() => {
+          setLeaving(false);
+          setShown(Date.now());
+        }}
+      >
+        Show alert
+      </Button>
+      {shown > 0 &&
+        createPortal(
+          <Alert
+            key={shown}
+            variant={variant as 'default'}
+            onMouseEnter={() => setHovered(true)}
+            onMouseLeave={() => setHovered(false)}
+            className={cn(
+              'fixed right-4 bottom-4 z-50 w-[min(24rem,calc(100vw-2rem))] pr-10 shadow-md transition-[box-shadow,border-color] duration-200 hover:border-foreground/20 hover:shadow-overlay',
+              leaving
+                ? 'animate-out fill-mode-forwards fade-out-0 slide-out-to-bottom-2'
+                : 'animate-in fade-in-0 slide-in-from-bottom-2',
+            )}
+          >
+            <AlertTitle>{title}</AlertTitle>
+            {description && <AlertDescription>{description}</AlertDescription>}
+            <Button
+              variant="ghost"
+              size="icon-xs"
+              className="absolute top-2.5 right-2.5 text-muted-foreground"
+              onClick={() => setLeaving(true)}
+            >
+              <Icon icon={faXmark} />
+              <span className="sr-only">Dismiss</span>
+            </Button>
+          </Alert>,
+          document.body,
+        )}
+    </>
+  );
+}
 
 function ControlledOTP({ maxLength }: { maxLength: number }) {
   const [value, setValue] = useState('');
@@ -159,15 +234,12 @@ export const PLAYGROUNDS: Record<string, PlaygroundDef> = {
   },
   alert: {
     controls: alertControls,
-    imports: ['Alert', 'AlertDescription', 'AlertTitle'],
+    imports: ['Alert', 'AlertDescription', 'AlertTitle', 'Button', 'Icon'],
     render: (values) => (
-      <Alert variant={v(values, 'variant') as 'default'} className="max-w-md">
-        <AlertTitle>{v(values, 'title')}</AlertTitle>
-        <AlertDescription>{v(values, 'description')}</AlertDescription>
-      </Alert>
+      <CornerAlert variant={v(values, 'variant')} title={v(values, 'title')} description={v(values, 'description')} />
     ),
     code: (values) =>
-      `<Alert${attrs(values, alertControls, ['title', 'description'])}>\n  <AlertTitle>${v(values, 'title')}</AlertTitle>\n  <AlertDescription>${v(values, 'description')}</AlertDescription>\n</Alert>`,
+      `const [open, setOpen] = useState(false);\n\n<Button variant="outline" onClick={() => setOpen(true)}>\n  Show alert\n</Button>\n{open && (\n  <Alert${attrs(values, alertControls, ['title', 'description'])} className="fixed right-4 bottom-4 z-50 w-96 pr-10 shadow-overlay animate-in fade-in-0 slide-in-from-bottom-2">\n    <AlertTitle>${v(values, 'title')}</AlertTitle>\n    <AlertDescription>${v(values, 'description')}</AlertDescription>\n    <Button variant="ghost" size="icon-xs" className="absolute top-2.5 right-2.5" onClick={() => setOpen(false)}>\n      <Icon icon={faXmark} />\n      <span className="sr-only">Dismiss</span>\n    </Button>\n  </Alert>\n)}`,
   },
   avatar: {
     controls: c({ image: { type: 'boolean', default: true }, fallback: { type: 'text', default: 'VL' } }),
@@ -424,6 +496,7 @@ export const PLAYGROUNDS: Record<string, PlaygroundDef> = {
     render: (values) => (
       <Modal
         trigger={<Button variant="outline">Open modal</Button>}
+        variant={v(values, 'variant') as 'default'}
         size={v(values, 'size') as 'md'}
         title={v(values, 'title')}
         description={v(values, 'description') || undefined}

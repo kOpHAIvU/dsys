@@ -265,6 +265,7 @@ export const COMPONENTS: Record<string, ComponentDoc> = {
     a11y: [
       '`title` becomes the accessible name, `description` the accessible description.',
       '`hideHeader` hides them visually but keeps them for screen readers.',
+      'The `variant` icon is decorative; say the status in the title or description too.',
     ],
   },
   'native-select': {

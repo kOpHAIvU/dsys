@@ -2548,6 +2548,13 @@
             "description": "Visually hide the title and description while keeping them for screen readers."
           },
           {
+            "name": "icon",
+            "type": "IconDefinition | null",
+            "default": null,
+            "required": false,
+            "description": "Icon in a tinted tile left of the title and description (stacked on narrow screens); `null` hides it. Status variants get a default icon."
+          },
+          {
             "name": "showCloseButton",
             "type": "boolean",
             "default": null,
@@ -2567,6 +2574,13 @@
             "default": null,
             "required": false,
             "description": "Element that opens the modal (rendered with `asChild`, so pass a single element such as a `<Button>`)."
+          },
+          {
+            "name": "variant",
+            "type": "\"default\" | \"destructive\" | \"info\" | \"success\" | \"warning\" | null",
+            "default": "default",
+            "required": false,
+            "description": ""
           }
         ]
       }
@@ -3629,7 +3643,7 @@
     "parts": [
       {
         "name": "Toaster",
-        "description": "App-wide toast host (sonner) themed with the design tokens and Font Awesome icons.\nRender once near the root, then call `toast('Saved')`, `toast.success(...)`, `toast.error(...)`.",
+        "description": "App-wide toast host (sonner) themed with the design tokens and Font Awesome icons.\nRender once near the root, then call `toast('Saved')`, `toast.success(...)`, `toast.error(...)`.\nToasts slide in, pause while hovered and get their full `duration` again when the pointer leaves.",
         "props": []
       }
     ]

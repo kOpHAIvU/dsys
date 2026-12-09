@@ -538,8 +538,12 @@
       "type": "registry:ui",
       "title": "Modal",
       "description": "One-line modal on Dialog with title, description, scrollable body, footer and size props.",
-      "dependencies": [],
-      "registryDependencies": ["@vulh/dialog", "@vulh/utils"],
+      "dependencies": [
+        "@fortawesome/fontawesome-svg-core",
+        "@fortawesome/free-solid-svg-icons",
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": ["@vulh/dialog", "@vulh/icon", "@vulh/utils"],
       "files": [
         {
           "path": "src/components/ui/modal.tsx",
@@ -829,7 +833,7 @@
       "title": "Toaster",
       "description": "sonner toast host themed with design tokens and Font Awesome icons; re-exports toast().",
       "dependencies": ["@fortawesome/free-solid-svg-icons", "sonner@^2.0.8"],
-      "registryDependencies": ["@vulh/icon", "@vulh/spinner"],
+      "registryDependencies": ["@vulh/icon", "@vulh/spinner", "@vulh/utils"],
       "files": [
         {
           "path": "src/components/ui/toaster.tsx",
