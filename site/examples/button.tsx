@@ -12,6 +12,7 @@ export function Variants() {
       <Button variant="outline">Outline</Button>
       <Button variant="ghost">Ghost</Button>
       <Button variant="destructive">Destructive</Button>
+      <Button variant="destructive-outline">Destructive outline</Button>
       <Button variant="link">Link</Button>
     </div>
   );
