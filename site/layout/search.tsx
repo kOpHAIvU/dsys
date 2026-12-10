@@ -15,12 +15,45 @@ import {
 } from '@/index';
 
 import { useRouter } from '../lib/router';
-import { NAV } from './nav';
+import { rankEntries } from '../lib/search';
+import { NAV, type NavItem } from './nav';
+
+type Entry = NavItem & { group: string };
+
+const ENTRIES: Entry[] = NAV.flatMap((group) => group.items.map((item) => ({ ...item, group: group.title })));
+
+/**
+ * We rank results ourselves (`shouldFilter={false}`): cmdk's default fuzzy filter matched letters scattered through
+ * descriptions, and it cannot reorder groups, so the best match could sit below weaker ones in an earlier group.
+ * While searching we show one flat list, best match first, so Enter opens it.
+ */
 
 /** Ctrl/Cmd+K (or "/") search over pages and components, built on our own CommandDialog. */
 export function Search() {
-  const [open, setOpen] = React.useState(false);
   const { navigate } = useRouter();
+  const [open, setOpen] = React.useState(false);
+  const [query, setQuery] = React.useState('');
+  const results = React.useMemo(() => (query.trim() ? rankEntries(ENTRIES, query) : null), [query]);
+
+  const onOpenChange = (next: boolean) => {
+    setOpen(next);
+    if (!next) setQuery('');
+  };
+
+  const renderItem = (item: Entry) => (
+    <CommandItem
+      key={item.href}
+      value={item.href}
+      onSelect={() => {
+        onOpenChange(false);
+        navigate(item.href);
+      }}
+    >
+      <Icon icon={item.group === 'Docs' ? faBook : faCube} className="text-muted-foreground" />
+      {item.title}
+      {results && <span className="ml-auto text-xs text-muted-foreground">{item.group}</span>}
+    </CommandItem>
+  );
 
   React.useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -29,6 +62,7 @@ export function Search() {
       if ((event.key.toLowerCase() === 'k' && (event.metaKey || event.ctrlKey)) || (event.key === '/' && !typing)) {
         event.preventDefault();
         setOpen((value) => !value);
+        setQuery('');
       }
     };
     document.addEventListener('keydown', onKeyDown);
@@ -40,7 +74,7 @@ export function Search() {
       <Button
         variant="outline"
         className="h-8 w-full justify-start gap-2 px-2.5 font-normal text-muted-foreground sm:w-56"
-        onClick={() => setOpen(true)}
+        onClick={() => onOpenChange(true)}
       >
         <Icon icon={faMagnifyingGlass} size="sm" />
         <span className="flex-1 text-left">Search docs…</span>
@@ -51,31 +85,21 @@ export function Search() {
       </Button>
       <CommandDialog
         open={open}
-        onOpenChange={setOpen}
+        onOpenChange={onOpenChange}
         title="Search documentation"
         description="Find a page or component."
+        commandProps={{ shouldFilter: false }}
       >
-        <CommandInput placeholder="Search pages and components…" />
+        <CommandInput placeholder="Search pages and components…" value={query} onValueChange={setQuery} />
         <CommandList>
           <CommandEmpty>No results found.</CommandEmpty>
-          {NAV.map((group) => (
-            <CommandGroup key={group.title} heading={group.title}>
-              {group.items.map((item) => (
-                <CommandItem
-                  key={item.href}
-                  value={`${group.title} ${item.title}`}
-                  keywords={item.keywords}
-                  onSelect={() => {
-                    setOpen(false);
-                    navigate(item.href);
-                  }}
-                >
-                  <Icon icon={group.title === 'Docs' ? faBook : faCube} className="text-muted-foreground" />
-                  {item.title}
-                </CommandItem>
+          {results
+            ? results.length > 0 && <CommandGroup heading="Results">{results.map(renderItem)}</CommandGroup>
+            : NAV.map((group) => (
+                <CommandGroup key={group.title} heading={group.title}>
+                  {ENTRIES.filter((entry) => entry.group === group.title).map(renderItem)}
+                </CommandGroup>
               ))}
-            </CommandGroup>
-          ))}
         </CommandList>
       </CommandDialog>
     </>

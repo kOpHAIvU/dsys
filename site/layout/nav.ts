@@ -1,6 +1,6 @@
 import { CATEGORIES, COMPONENT_LIST } from '../data/components';
 
-export type NavItem = { title: string; href: string; keywords?: string[] };
+export type NavItem = { title: string; href: string; keywords?: string[]; description?: string };
 export type NavGroup = { title: string; items: NavItem[] };
 
 export const PAGES: NavItem[] = [
@@ -23,7 +23,8 @@ export const NAV: NavGroup[] = [
     items: COMPONENT_LIST.filter((component) => component.category === category).map((component) => ({
       title: component.title,
       href: `/components/${component.name}`,
-      keywords: [component.name, component.description],
+      keywords: [component.name],
+      description: component.description,
     })),
   })).filter((group) => group.items.length > 0),
 ];
