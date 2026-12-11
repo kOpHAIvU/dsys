@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.1 - 2026-12-11
+
+- Checkbox: a checked or indeterminate box keeps its filled `primary` background in dark mode. `dark:bg-input/30` has
+  the same specificity as `data-[state=checked]:bg-primary` under the `&:is(.dark *)` variant and comes later, so a
+  checked box showed the faint unchecked fill with a dark tick on it.
+
 ## 0.5.0 - 2026-12-09
 
 - Button: `destructive-outline` variant, an outlined button with destructive text for secondary destructive actions
