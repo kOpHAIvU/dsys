@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.6.0 - 2026-12-11
+
+Visual refresh toward a quieter, document-first look. No exports, props or variants were removed, but sizes and
+colors change, so check layouts that depend on control heights.
+
+- Tokens: warm neutral grays, a blue brand (`--primary`, AA 4.9:1 with white), `--accent` is now a neutral hover fill
+  instead of an indigo tint, and success/info/destructive are dark enough to use as text. Warning stays the bright
+  yellow. `--overlay-shadow` carries a 1px ring, so floating surfaces no longer need a border.
+- Radius roles (`--radius` stays 10px: sm 6, md 8, lg 10, xl 14): buttons and menu items 8px; inputs, selects,
+  menus and popovers 10px; cards and dialogs 14px.
+- Controls are more compact: Button, Input, Select, NativeSelect, InputGroup and Toggle default to 32px (`sm` 28px,
+  `lg` 36px). Fields sit on a `muted` fill and turn white on focus; no `shadow-xs` on controls.
+- Checkbox and RadioGroup: 1.5px muted borders. Switch: smaller 32×18 track.
+- Menus (DropdownMenu, ContextMenu, Menubar, Select, Command): 28px rows, rounded-md items, small muted section
+  labels, borderless panels with `shadow-overlay`. Popover and HoverCard match.
+- Dialog: borderless rounded-xl panel, 16px title, 28px ghost close button.
+- Tooltip: tighter, medium weight, no arrow.
+- Badge: tinted pill (`bg-*/10` + colored text), 20px tall, `rounded-full` (`warning` stays a solid yellow pill with
+  dark text). `default` is now a soft blue tag instead of a solid fill.
+- Tabs: underline style. The active tab gets a 2px foreground underline; the others show a gray fill on hover.
+- Card: no shadow, 20px padding. Table: muted header text, 36px header rows, tighter cells.
+
 ## 0.5.1 - 2026-12-11
 
 - Checkbox: a checked or indeterminate box keeps its filled `primary` background in dark mode. `dark:bg-input/30` has

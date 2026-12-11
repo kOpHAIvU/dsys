@@ -50,7 +50,7 @@ describe('Button', () => {
     const button = screen.getByRole('button', { name: 'Delete' });
     expect(button).toHaveAttribute('data-variant', 'destructive');
     expect(button.className).toContain('bg-destructive');
-    expect(button.className).toContain('h-8');
+    expect(button.className).toContain('h-7');
   });
 
   it('is disabled and busy while loading', async () => {
