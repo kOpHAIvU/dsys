@@ -14,7 +14,7 @@ function NativeSelect({ className, ...props }: React.ComponentProps<'select'>) {
       <select
         data-slot="native-select"
         className={cn(
-          'h-9 w-full min-w-0 appearance-none rounded-md border border-input bg-transparent px-3 py-2 pr-9 text-sm shadow-xs transition-[color,box-shadow] outline-none selection:bg-primary selection:text-primary-foreground placeholder:text-muted-foreground disabled:pointer-events-none disabled:cursor-not-allowed dark:bg-input/30 dark:hover:bg-input/50',
+          'h-8 w-full min-w-0 cursor-pointer appearance-none rounded-lg border border-input bg-muted px-2.5 py-1 pr-8 text-sm transition-[color,background-color,border-color,box-shadow] duration-100 outline-none placeholder:text-muted-foreground hover:border-muted-foreground/40 focus-visible:bg-background disabled:pointer-events-none disabled:cursor-not-allowed',
           'focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50',
           'aria-invalid:border-destructive aria-invalid:ring-destructive/20',
           className,
@@ -24,7 +24,7 @@ function NativeSelect({ className, ...props }: React.ComponentProps<'select'>) {
       <Icon
         icon={faChevronDown}
         size="xs"
-        className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-muted-foreground select-none"
+        className="pointer-events-none absolute top-1/2 right-2.5 -translate-y-1/2 text-muted-foreground select-none"
       />
     </div>
   );

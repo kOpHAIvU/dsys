@@ -1,6 +1,6 @@
 {
   "name": "@vulh/dsys",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "vulh design system: shadcn/ui components on Radix + Tailwind CSS v4 + Font Awesome icons.",
   "keywords": [
     "design-system",
